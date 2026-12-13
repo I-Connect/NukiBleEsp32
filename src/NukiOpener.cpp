@@ -35,7 +35,8 @@ Nuki::CmdResult NukiOpener::lockAction(const LockAction lockAction, const uint32
   }
   else
   {
-      unsigned char payload[5 + nameSuffixLen] = {0};
+      unsigned char payload[5 + nameSuffixLen];
+      memset(payload, 0, sizeof(payload));
       memcpy(payload, &lockAction, sizeof(LockAction));
       memcpy(&payload[sizeof(LockAction)], &nukiAppId, 4);
       memcpy(&payload[sizeof(LockAction) + 4], &flags, 1);

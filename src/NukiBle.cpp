@@ -1368,8 +1368,10 @@ bool NukiBle::sendEncryptedMessage(Command commandIdentifier, const unsigned cha
   }
 
   //compose plain data
-  unsigned char plainData[6 + payloadLen] = {};
-  unsigned char plainDataWithCrc[8 + payloadLen] = {};
+  unsigned char plainData[6 + payloadLen];
+  unsigned char plainDataWithCrc[8 + payloadLen];
+  memset(plainData, 0, sizeof(plainData));
+  memset(plainDataWithCrc, 0, sizeof(plainDataWithCrc));
 
   if(encryptPairing) {
     plainData[0] = (deviceId >> (8 * 0)) & 0xff;
@@ -1411,7 +1413,8 @@ bool NukiBle::sendEncryptedMessage(Command commandIdentifier, const unsigned cha
   }
 
   //Encrypt plain data
-  unsigned char plainDataEncr[ sizeof(plainDataWithCrc) + crypto_secretbox_MACBYTES] = {0};
+  unsigned char plainDataEncr[ sizeof(plainDataWithCrc) + crypto_secretbox_MACBYTES];
+  memset(plainDataEncr, 0, sizeof(plainDataEncr));
   int encrMsgLen = encode(plainDataEncr, plainDataWithCrc, sizeof(plainDataWithCrc), sentNonce, secretKeyK, logger);
 
   if (encrMsgLen >= 0) {
@@ -1423,7 +1426,8 @@ bool NukiBle::sendEncryptedMessage(Command commandIdentifier, const unsigned cha
     printBuffer((byte*)plainDataEncr, sizeof(plainDataEncr), false, "Plain data encrypted: ", debugNukiHexData, logger);
 
     //compose complete message
-    unsigned char dataToSend[sizeof(additionalData) + sizeof(plainDataEncr)] = {};
+    unsigned char dataToSend[sizeof(additionalData) + sizeof(plainDataEncr)];
+    memset(dataToSend, 0, sizeof(dataToSend));
     memcpy(&dataToSend[0], additionalData, sizeof(additionalData));
     memcpy(&dataToSend[30], plainDataEncr, sizeof(plainDataEncr));
 
