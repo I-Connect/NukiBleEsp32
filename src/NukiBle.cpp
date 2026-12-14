@@ -88,7 +88,11 @@ void NukiBle::initialize(bool initAltConnect) {
   }
 
   pClient = NimBLEDevice::createClient();
+  #if defined(NIMBLE_CPP_VERSION_MAJOR) && NIMBLE_CPP_VERSION_MAJOR >= 3
+  pClient->setCallbacks(*this);
+  #else
   pClient->setClientCallbacks(this);
+  #endif
   #if !defined(CONFIG_IDF_TARGET_ESP32C5)
   pClient->setConnectionParams(12,24,0,600,64,64);
   #endif
