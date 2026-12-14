@@ -915,7 +915,7 @@ void logInternalLogEntry(InternalLogEntry internalLogEntry, bool debug, Print* L
       Log->println();
     }
 
-    logMessageVar("data: %d", (unsigned int)internalLogEntry.data, Log, 4);
+    logMessageVar("data: %d", (unsigned int)(uintptr_t)internalLogEntry.data, Log, 4);
   }
 }
 
