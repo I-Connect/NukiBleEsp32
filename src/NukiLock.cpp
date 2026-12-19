@@ -792,6 +792,35 @@ Nuki::CmdResult NukiLock::connectWifi(NewWifiConnection newWifiConnection) {
   return executeAction(action);
 }
 
+Nuki::CmdResult NukiLock::requestDoorSensorConfig(DoorSensorConfig* retrievedDoorSensorConfig) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallenge;
+  action.command = Command::RequestDoorSensorConfig;
+
+  doorSensorConfigLen = 0;
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    if (doorSensorConfigLen == 0) {
+      return Nuki::CmdResult::Failed;
+    }
+    memcpy(retrievedDoorSensorConfig, &doorSensorConfig, sizeof(DoorSensorConfig));
+  }
+  return result;
+}
+
+Nuki::CmdResult NukiLock::setDoorSensorConfig(DoorSensorConfig newDoorSensorConfig) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::SetDoorSensorConfig;
+  memcpy(action.payload, &newDoorSensorConfig, sizeof(DoorSensorConfig));
+  // Older firmware knows only the first two settings.
+  action.payloadLen = (doorSensorConfigLen > 0 && doorSensorConfigLen < sizeof(DoorSensorConfig)) ? 2 : sizeof(DoorSensorConfig);
+
+  return executeAction(action);
+}
+
 Nuki::CmdResult NukiLock::requestGeneralStatistics(GeneralStatistics* retrievedGeneralStatistics) {
   Action action;
 
@@ -1121,6 +1150,7 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
       if (!copyPayload(&doorSensorConfig, sizeof(doorSensorConfig), 1, data, dataLen, "doorSensorConfig")) {
         break;
       }
+      doorSensorConfigLen = dataLen;
       if (debugNukiReadableData) {
         logDoorSensorConfig(doorSensorConfig, true, logger);
       }
