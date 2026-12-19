@@ -707,6 +707,91 @@ Nuki::CmdResult NukiLock::retrieveLogEntries(const uint32_t startIndex, const ui
   return executeAction(action);
 }
 
+Nuki::CmdResult NukiLock::requestMqttConfig(MqttConfig* retrievedMqttConfig) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::RequestMqttConfig;
+
+  mqttConfigReceived = false;
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    if (!mqttConfigReceived) {
+      return Nuki::CmdResult::Failed;
+    }
+    memcpy(retrievedMqttConfig, &mqttConfig, sizeof(MqttConfig));
+  }
+  return result;
+}
+
+Nuki::CmdResult NukiLock::requestMqttConfigForMigration(MqttConfigForMigration* retrievedMqttConfig) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::RequestMqttConfigForMigration;
+
+  mqttConfigForMigrationReceived = false;
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    if (!mqttConfigForMigrationReceived) {
+      return Nuki::CmdResult::Failed;
+    }
+    memcpy(retrievedMqttConfig, &mqttConfigForMigration, sizeof(MqttConfigForMigration));
+  }
+  return result;
+}
+
+Nuki::CmdResult NukiLock::setMqttConfig(NewMqttConfig newMqttConfig) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::SetMqttConfig;
+  memcpy(action.payload, &newMqttConfig, sizeof(NewMqttConfig));
+  action.payloadLen = sizeof(NewMqttConfig);
+
+  return executeAction(action);
+}
+
+Nuki::CmdResult NukiLock::requestWifiConfig(WifiConfig* retrievedWifiConfig) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::ReadWifiConfig;
+
+  wifiConfigReceived = false;
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    if (!wifiConfigReceived) {
+      return Nuki::CmdResult::Failed;
+    }
+    memcpy(retrievedWifiConfig, &wifiConfig, sizeof(WifiConfig));
+  }
+  return result;
+}
+
+Nuki::CmdResult NukiLock::setWifiConfig(bool enabled, uint16_t expertSettings) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::SetWifiConfig;
+  action.payload[0] = enabled ? 1 : 0;
+  memcpy(&action.payload[1], &expertSettings, 2);
+  action.payloadLen = 3;
+
+  return executeAction(action);
+}
+
+Nuki::CmdResult NukiLock::connectWifi(NewWifiConnection newWifiConnection) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::ConnectWifi;
+  memcpy(action.payload, &newWifiConnection, sizeof(NewWifiConnection));
+  action.payloadLen = sizeof(NewWifiConnection);
+
+  return executeAction(action);
+}
+
 Nuki::CmdResult NukiLock::requestGeneralStatistics(GeneralStatistics* retrievedGeneralStatistics) {
   Action action;
 
@@ -944,6 +1029,7 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
       if (!copyPayload(&mqttConfig, sizeof(mqttConfig), 1, data, dataLen, "mqttConfig")) {
         break;
       }
+      mqttConfigReceived = true;
       if (debugNukiReadableData) {
         logMqttConfig(mqttConfig, true, logger);
       }
@@ -953,6 +1039,7 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
       if (!copyPayload(&mqttConfigForMigration, sizeof(mqttConfigForMigration), 1, data, dataLen, "mqttConfigForMigration")) {
         break;
       }
+      mqttConfigForMigrationReceived = true;
       if (debugNukiReadableData) {
         logMqttConfigForMigration(mqttConfigForMigration, true, logger);
       }
@@ -975,6 +1062,7 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
       if (!copyPayload(&wifiConfig, sizeof(wifiConfig), 1, data, dataLen, "wifiConfig")) {
         break;
       }
+      wifiConfigReceived = true;
       if (debugNukiReadableData) {
         logWifiConfig(wifiConfig, true, logger);
       }

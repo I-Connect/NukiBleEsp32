@@ -496,6 +496,37 @@ class NukiLock : public Nuki::NukiBle {
     void getWifiScanEntries(std::list<WifiScanEntry>* wifiScanEntries);
 
     /**
+     * @brief Reads the settings of the lock's built-in MQTT client (locks with Wi-Fi), without the password.
+     */
+    Nuki::CmdResult requestMqttConfig(MqttConfig* retrievedMqttConfig);
+
+    /**
+     * @brief The same settings including the broker password, as the lock hands them out for a
+     * migration. Meant for writing a changed config back; do not publish it.
+     */
+    Nuki::CmdResult requestMqttConfigForMigration(MqttConfigForMigration* retrievedMqttConfig);
+
+    /**
+     * @brief Writes the settings of the lock's built-in MQTT client.
+     */
+    Nuki::CmdResult setMqttConfig(NewMqttConfig newMqttConfig);
+
+    /**
+     * @brief Reads whether the lock's built-in Wi-Fi is on, and its expert settings.
+     */
+    Nuki::CmdResult requestWifiConfig(WifiConfig* retrievedWifiConfig);
+
+    /**
+     * @brief Switches the lock's built-in Wi-Fi on or off, keeping the given expert settings.
+     */
+    Nuki::CmdResult setWifiConfig(bool enabled, uint16_t expertSettings);
+
+    /**
+     * @brief Lets the lock join a Wi-Fi network.
+     */
+    Nuki::CmdResult connectWifi(NewWifiConnection newWifiConnection);
+
+    /**
      * @brief Returns battery critical state parsed from the battery state byte (battery critical byte)
      *
      * Note that `retrieveOpenerState()` needs to be called first to retrieve the needed data
@@ -571,6 +602,9 @@ class NukiLock : public Nuki::NukiBle {
     MqttConfig mqttConfig;
     MqttConfigForMigration mqttConfigForMigration;
     WifiConfig wifiConfig;
+    bool mqttConfigReceived = false;
+    bool mqttConfigForMigrationReceived = false;
+    bool wifiConfigReceived = false;
     WifiConfigForMigration wifiConfigForMigration;
     GeneralStatistics generalStatistics;
     bool generalStatisticsReceived = false;
