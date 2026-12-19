@@ -793,6 +793,23 @@ Nuki::CmdResult NukiBle::setKeypad2Config(NewKeypad2Config newKeypad2Config) {
   return executeAction(action);
 }
 
+Nuki::CmdResult NukiBle::setKeypad2Config(NewKeypad2Config newKeypad2Config, uint8_t nfcMode, uint8_t nfcPollingInterval, uint8_t theftDetection) {
+  if (newKeypad2Config.ledBrightness > 5 || newKeypad2Config.buttonMode > 1 || newKeypad2Config.lockAction > 4) {
+    return Nuki::CmdResult::Failed;
+  }
+  NukiLock::Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::SetKeypad2Config;
+  memcpy(action.payload, &newKeypad2Config, sizeof(NewKeypad2Config));
+  action.payload[sizeof(NewKeypad2Config)] = nfcMode;
+  action.payload[sizeof(NewKeypad2Config) + 1] = nfcPollingInterval;
+  action.payload[sizeof(NewKeypad2Config) + 2] = theftDetection;
+  action.payloadLen = sizeof(NewKeypad2Config) + 3;
+
+  return executeAction(action);
+}
+
 Nuki::CmdResult NukiBle::updateKeypadEntry(UpdatedKeypadEntry updatedKeyPadEntry) {
   //TODO verify data validity
   NukiLock::Action action;
