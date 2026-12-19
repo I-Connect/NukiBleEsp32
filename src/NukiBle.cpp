@@ -810,6 +810,34 @@ Nuki::CmdResult NukiBle::setKeypad2Config(NewKeypad2Config newKeypad2Config, uin
   return executeAction(action);
 }
 
+Nuki::CmdResult NukiBle::enableLogging(bool enable) {
+  NukiLock::Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::EnableLogging;
+  action.payload[0] = enable ? 1 : 0;
+  action.payloadLen = 1;
+
+  return executeAction(action);
+}
+
+Nuki::CmdResult NukiBle::requestLoggingEnabled(bool* enabled) {
+  NukiLock::Action action;
+  // Start index 0, no entries, newest first, with the total count: only the count record comes back.
+  unsigned char payload[8] = {0, 0, 0, 0, 0, 0, 1, 1};
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::RequestLogEntries;
+  memcpy(action.payload, payload, sizeof(payload));
+  action.payloadLen = sizeof(payload);
+
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    *enabled = loggingEnabled;
+  }
+  return result;
+}
+
 Nuki::CmdResult NukiBle::updateKeypadEntry(UpdatedKeypadEntry updatedKeyPadEntry) {
   //TODO verify data validity
   NukiLock::Action action;
