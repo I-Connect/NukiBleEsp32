@@ -482,6 +482,19 @@ class NukiLock : public Nuki::NukiBle {
     Nuki::CmdResult requestGeneralStatistics(GeneralStatistics* retrievedGeneralStatistics);
 
     /**
+     * @brief Get the daily statistics received after requestDailyStatistics(): one record per
+     * day, at most the five the request asks for.
+     *
+     * @param requestedDailyStatistics list to store the returned records
+     */
+    void getDailyStatistics(std::list<DailyStatistics>* requestedDailyStatistics);
+
+    /**
+     * @brief Asks the lock for its daily statistics and collects the records for getDailyStatistics().
+     */
+    Nuki::CmdResult retrieveDailyStatistics();
+
+    /**
      * @brief Scan for WiFi networks
      *
      * @param scanDurationSeconds Amount of seconds to scan for WiFi networks
@@ -575,6 +588,7 @@ class NukiLock : public Nuki::NukiBle {
     GeneralStatistics generalStatistics;
     bool generalStatisticsReceived = false;
     DailyStatistics dailyStatistics;
+    std::list<DailyStatistics> listOfDailyStatistics;
     DoorSensorConfig doorSensorConfig;
 };
 

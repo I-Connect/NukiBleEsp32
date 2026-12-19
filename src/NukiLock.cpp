@@ -724,6 +724,19 @@ Nuki::CmdResult NukiLock::requestGeneralStatistics(GeneralStatistics* retrievedG
   return result;
 }
 
+Nuki::CmdResult NukiLock::retrieveDailyStatistics() {
+  listOfDailyStatistics.clear();
+  return requestDailyStatistics();
+}
+
+void NukiLock::getDailyStatistics(std::list<DailyStatistics>* requestedDailyStatistics) {
+  requestedDailyStatistics->clear();
+
+  for (const auto& it : listOfDailyStatistics) {
+    requestedDailyStatistics->push_back(it);
+  }
+}
+
 Nuki::CmdResult NukiLock::getAccessoryInfo(const uint8_t accessoryType) {
   return requestAccessoryInfo(accessoryType, nullptr);
 }
@@ -1005,6 +1018,10 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
     case Command::DailyStatistics : {
       if (!copyPayload(&dailyStatistics, sizeof(dailyStatistics), 1, data, dataLen, "dailyStatistics")) {
         break;
+      }
+      // retrieveDailyStatistics() starts a new list; capped so it cannot grow without end.
+      if (listOfDailyStatistics.size() < 31) {
+        listOfDailyStatistics.push_back(dailyStatistics);
       }
       if (debugNukiReadableData) {
         logDailyStatistics(dailyStatistics, true, logger);
