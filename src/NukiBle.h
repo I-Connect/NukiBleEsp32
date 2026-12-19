@@ -323,6 +323,15 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
     Nuki::CmdResult requestDailyStatistics();
 
     /**
+     * @brief Asks the lock or opener what it last heard from one of its accessories (a Keypad 2):
+     * firmware and hardware version, battery voltage, temperature. Works on both device types.
+     *
+     * @param accessoryType see Nuki::AccessoryType
+     * @param retrievedAccessoryInfo filled when the result is Success
+     */
+    Nuki::CmdResult requestAccessoryInfo(const uint8_t accessoryType, AccessoryInfo* retrievedAccessoryInfo);
+
+    /**
      * @brief Sends the time to be set to the lock via BLE
      *
      * @param time Nuki api based datatype to send
@@ -720,6 +729,8 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
     std::list<KeypadEntry> listOfKeyPadEntries;
     std::list<FingerprintEntry> listOfFingerprintEntries;
     std::list<AuthorizationEntry> listOfAuthorizationEntries;
+    AccessoryInfo accessoryInfo;
+    bool accessoryInfoReceived = false;
     AuthorizationIdType authorizationIdType = AuthorizationIdType::Bridge;
 };
 
