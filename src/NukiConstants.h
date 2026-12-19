@@ -409,6 +409,18 @@ struct __attribute__((packed)) WifiConfigForMigration {
 
 struct __attribute__((packed)) Keypad2Config {
   uint8_t updatePending = 0;
+  uint8_t ledBrightness = 0;   // 0 to 5
+  uint8_t batteryType = 0;
+  uint8_t buttonMode = 0;      // 0 or 1
+  uint8_t lockAction = 0;      // 0 to 4
+  // Only sent by newer firmware; 255 means the device did not send it.
+  uint8_t nfcMode = 255;
+  uint8_t nfcPollingInterval = 255;
+  uint8_t theftDetection = 255;
+};
+
+// The writable part of Keypad2Config, in the order SetKeypad2Config takes it.
+struct __attribute__((packed)) NewKeypad2Config {
   uint8_t ledBrightness = 0;
   uint8_t batteryType = 0;
   uint8_t buttonMode = 0;

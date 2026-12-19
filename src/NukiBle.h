@@ -332,6 +332,22 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
     Nuki::CmdResult requestAccessoryInfo(const uint8_t accessoryType, AccessoryInfo* retrievedAccessoryInfo);
 
     /**
+     * @brief Reads the settings of the Keypad 2 paired to the lock or opener (LED brightness,
+     * battery type, button mode, the action of its back key).
+     *
+     * @param retrievedKeypad2Config filled when the result is Success
+     */
+    Nuki::CmdResult requestKeypad2Config(Keypad2Config* retrievedKeypad2Config);
+
+    /**
+     * @brief Writes the settings of the Keypad 2 paired to the lock or opener. The device hands
+     * them to the keypad the next time the keypad connects (updatePending in the config).
+     *
+     * @param newKeypad2Config values out of range are refused with CmdResult::Failed
+     */
+    Nuki::CmdResult setKeypad2Config(NewKeypad2Config newKeypad2Config);
+
+    /**
      * @brief Sends the time to be set to the lock via BLE
      *
      * @param time Nuki api based datatype to send
@@ -731,6 +747,8 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
     std::list<AuthorizationEntry> listOfAuthorizationEntries;
     AccessoryInfo accessoryInfo;
     bool accessoryInfoReceived = false;
+    Keypad2Config keypad2Config;
+    bool keypad2ConfigReceived = false;
     AuthorizationIdType authorizationIdType = AuthorizationIdType::Bridge;
 };
 
