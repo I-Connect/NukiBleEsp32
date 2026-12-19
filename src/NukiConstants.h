@@ -147,6 +147,8 @@ enum class Command : uint16_t {
   AccessoryInfo                 = 0x0090,
   RequestAccessoryInfo          = 0x0091,
   DoorSensorReport              = 0x0092,
+  UpdateFingerprintEntry        = 0x0096,
+  RemoveFingerprintEntry        = 0x0097,
   RequestFingerprintEntries     = 0x0098,
   FingerprintEntry              = 0x0099,
   GetKeypad2Config              = 0x009A,
