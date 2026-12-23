@@ -1,5 +1,8 @@
 var _nuki_constants_8h =
 [
+    [ "Nuki::AccessoryType", "namespace_nuki.html#a9b44f3ddcf321dc493ba92492fea1b5d", [
+      [ "Nuki::AccessoryType::Keypad2", "namespace_nuki.html#a9b44f3ddcf321dc493ba92492fea1b5da6661e97974ef5a2783c987ea071f8a0a", null ]
+    ] ],
     [ "Nuki::AdvertisingMode", "namespace_nuki.html#a50cd8903d8350caa174b2a5923ab7c62", [
       [ "Nuki::AdvertisingMode::Automatic", "namespace_nuki.html#a50cd8903d8350caa174b2a5923ab7c62a086247a9b57fde6eefee2a0c4752242d", null ],
       [ "Nuki::AdvertisingMode::Normal", "namespace_nuki.html#a50cd8903d8350caa174b2a5923ab7c62a960b44c579bc2f6818d2daaf9e4c16f0", null ],

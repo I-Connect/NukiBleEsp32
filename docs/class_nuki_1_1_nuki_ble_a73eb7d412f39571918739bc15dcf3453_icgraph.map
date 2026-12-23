@@ -1,0 +1,5 @@
+<map id="Nuki::NukiBle::requestAccessoryInfo" name="Nuki::NukiBle::requestAccessoryInfo">
+<area shape="rect" id="Node000001" title="Asks the lock or opener what it last heard from one of its accessories (a Keypad 2): firmware and har..." alt="" coords="193,13,425,38"/>
+<area shape="rect" id="Node000002" href="$class_nuki_lock_1_1_nuki_lock.html#a6847909be0a92fd0c209d53a3312447b" title="Retrieve information about an accessory." alt="" coords="5,5,145,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,28,145,28,145,23,177,23"/>
+</map>

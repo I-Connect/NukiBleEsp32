@@ -1,5 +1,7 @@
 var NAVTREEINDEX1 =
 {
+"class_nuki_1_1_smartlock_event_handler.html":[2,0,0,1],
+"class_nuki_1_1_smartlock_event_handler.html#a6f37f65088c096a7607f01b16fbdb9aa":[1,0,0,1,0],
 "class_nuki_1_1_smartlock_event_handler.html#a6f37f65088c096a7607f01b16fbdb9aa":[2,0,0,1,0],
 "class_nuki_1_1_smartlock_event_handler.html#af5cebe7eda52707bd70beb8e76779f35":[1,0,0,1,1],
 "class_nuki_1_1_smartlock_event_handler.html#af5cebe7eda52707bd70beb8e76779f35":[2,0,0,1,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX1 =
 "class_nuki_opener_1_1_nuki_opener.html#af7bf0184f8d1996da0660950c9147c5d":[2,0,2,1,16],
 "classes.html":[2,1],
 "dir_68267d1309a1af8e8297ef4c3efbcdba.html":[3,0,0],
-"files.html":[3,0],
-"functions.html":[2,3,0],
-"functions.html":[2,3,0,0]
+"files.html":[3,0]
 };

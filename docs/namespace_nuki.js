@@ -2,6 +2,9 @@ var namespace_nuki =
 [
     [ "NukiBle", "class_nuki_1_1_nuki_ble.html", "class_nuki_1_1_nuki_ble" ],
     [ "SmartlockEventHandler", "class_nuki_1_1_smartlock_event_handler.html", "class_nuki_1_1_smartlock_event_handler" ],
+    [ "AccessoryType", "namespace_nuki.html#a9b44f3ddcf321dc493ba92492fea1b5d", [
+      [ "Keypad2", "namespace_nuki.html#a9b44f3ddcf321dc493ba92492fea1b5da6661e97974ef5a2783c987ea071f8a0a", null ]
+    ] ],
     [ "AdvertisingMode", "namespace_nuki.html#a50cd8903d8350caa174b2a5923ab7c62", [
       [ "Automatic", "namespace_nuki.html#a50cd8903d8350caa174b2a5923ab7c62a086247a9b57fde6eefee2a0c4752242d", null ],
       [ "Normal", "namespace_nuki.html#a50cd8903d8350caa174b2a5923ab7c62a960b44c579bc2f6818d2daaf9e4c16f0", null ],

@@ -1,0 +1,44 @@
+<map id="Nuki::NukiBle::requestAccessoryInfo" name="Nuki::NukiBle::requestAccessoryInfo">
+<area shape="rect" id="Node000001" title="Asks the lock or opener what it last heard from one of its accessories (a Keypad 2): firmware and har..." alt="" coords="5,276,238,302"/>
+<area shape="rect" id="Node000002" href="$class_nuki_1_1_nuki_ble.html#af1f1e299e8d97e053bba80e92ba285d6" title=" " alt="" coords="286,276,474,302"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,286,270,286,270,292,238,292"/>
+<area shape="rect" id="Node000003" href="$class_nuki_1_1_nuki_ble.html#ada0f3beebd95d35c122e25dd3f9eb886" title=" " alt="" coords="540,211,723,252"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="439,273,524,253,526,258,440,278"/>
+<area shape="rect" id="Node000005" href="$class_nuki_1_1_nuki_ble.html#a6e8fca90c04249660dce6cb993eb4495" title=" " alt="" coords="789,268,999,309"/>
+<area shape="poly" id="edge20_Node000002_Node000005" title=" " alt="" coords="470,300,522,305,632,309,741,305,774,302,774,308,741,310,632,315,522,310,469,305"/>
+<area shape="rect" id="Node000006" href="$class_nuki_1_1_nuki_ble.html#ac7ce691d9c3e586474655d1663eb2e20" title=" " alt="" coords="806,219,982,244"/>
+<area shape="poly" id="edge23_Node000002_Node000006" title=" " alt="" coords="474,283,601,276,741,261,823,246,824,251,742,266,602,281,475,288"/>
+<area shape="rect" id="Node000007" href="$class_nuki_1_1_nuki_ble.html#af3650133f46aeca48a5f01b95d23ab71" title=" " alt="" coords="796,120,992,146"/>
+<area shape="poly" id="edge24_Node000002_Node000007" title=" " alt="" coords="383,275,399,234,426,180,467,125,492,101,521,83,551,68,579,60,604,57,629,57,680,67,742,82,767,93,790,105,816,113,814,118,788,110,764,98,740,87,679,72,628,62,604,62,580,65,553,73,523,87,495,106,471,129,431,183,403,237,388,276"/>
+<area shape="rect" id="Node000008" href="$class_nuki_1_1_nuki_ble.html#a59169a9f492793762e3c6ba39b611b07" title=" " alt="" coords="536,96,727,137"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="389,274,440,213,478,177,521,147,530,142,532,146,523,151,481,181,444,217,393,277"/>
+<area shape="rect" id="Node000011" href="$class_nuki_1_1_nuki_ble.html#ad135bb1455665decfddff67772c1d411" title=" " alt="" coords="526,161,737,187"/>
+<area shape="poly" id="edge14_Node000002_Node000011" title=" " alt="" coords="396,273,450,236,521,197,542,189,544,194,523,202,453,240,399,278"/>
+<area shape="rect" id="Node000012" href="$class_nuki_1_1_nuki_ble.html#ac403c0ad4fe8a89f4cd57ddf647613df" title="A change of one entry: nothing more comes from the device after its answer (a list request is followe..." alt="" coords="522,427,741,452"/>
+<area shape="poly" id="edge21_Node000002_Node000012" title=" " alt="" coords="394,300,445,356,482,387,523,413,535,419,533,423,521,418,479,391,442,359,390,304"/>
+<area shape="rect" id="Node000013" href="$class_nuki_1_1_nuki_ble.html#a050f54fbfcea03dc5238e8c66a7e89ca" title="Returns pairing state (if credentials are stored or not)." alt="" coords="528,476,736,502"/>
+<area shape="poly" id="edge22_Node000002_Node000013" title=" " alt="" coords="390,301,408,334,438,378,477,424,524,463,532,467,529,472,520,467,473,428,433,382,404,337,385,303"/>
+<area shape="rect" id="Node000014" href="$class_nuki_1_1_nuki_ble.html#a1883d4d8bbc6921ae9bfbb6d18671ee7" title="Asks for the challenge of the next command now, if there is a connection and no command is running...." alt="" coords="526,377,737,403"/>
+<area shape="poly" id="edge25_Node000002_Node000014" title=" " alt="" coords="406,300,459,327,523,356,565,370,563,375,521,361,457,332,404,305"/>
+<area shape="rect" id="Node000004" href="$class_nuki_1_1_nuki_ble.html#a4e1de69ee63f338e6e1fe088f72d7b3f" title="The device answered a command with an error report. The connection is closed only for the errors that..." alt="" coords="806,169,982,195"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="723,212,807,196,808,201,724,217"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="724,249,784,262,782,267,723,254"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="724,229,790,229,790,234,724,234"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="716,208,740,197,754,187,763,176,773,165,788,155,800,149,802,154,791,159,776,169,767,180,758,191,743,202,718,213"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="711,135,790,156,819,163,818,168,789,161,710,140"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="727,135,743,147,755,160,762,175,768,202,773,229,780,242,791,255,794,257,791,262,787,259,775,245,768,231,763,203,757,176,751,163,740,151,724,140"/>
+<area shape="poly" id="edge12_Node000008_Node000006" title=" " alt="" coords="722,135,743,147,759,162,767,177,776,192,791,205,799,210,796,215,788,210,772,195,763,180,755,165,740,151,720,140"/>
+<area shape="poly" id="edge13_Node000008_Node000007" title=" " alt="" coords="728,120,780,123,780,129,728,125"/>
+<area shape="rect" id="Node000009" href="$class_nuki_1_1_nuki_ble.html#a252293e3e2ae14f9b879d27629d64a8a" title=" " alt="" coords="809,55,979,96"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="727,99,794,89,794,94,728,104"/>
+<area shape="rect" id="Node000010" href="$class_nuki_1_1_nuki_ble.html#a25207bb564a4b54b8dd8c872177b53a7" title="Returns if BLE is pairing/paired/connected with a Smart Lock Ultra." alt="" coords="807,5,981,31"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="671,94,726,67,788,41,814,33,816,38,790,46,728,72,673,98"/>
+<area shape="poly" id="edge15_Node000011_Node000004" title=" " alt="" coords="738,175,790,176,790,182,738,180"/>
+<area shape="poly" id="edge16_Node000011_Node000005" title=" " alt="" coords="717,185,743,197,759,212,768,226,776,241,791,255,798,259,795,264,788,259,772,244,763,229,755,215,740,202,715,190"/>
+<area shape="poly" id="edge18_Node000011_Node000006" title=" " alt="" coords="694,185,818,212,817,217,693,190"/>
+<area shape="poly" id="edge19_Node000011_Node000007" title=" " alt="" coords="717,158,793,146,794,151,718,163"/>
+<area shape="poly" id="edge17_Node000011_Node000009" title=" " alt="" coords="710,158,740,146,754,137,764,127,773,116,788,105,798,100,801,105,791,110,777,120,767,130,758,141,743,151,712,163"/>
+<area shape="poly" id="edge26_Node000014_Node000005" title=" " alt="" coords="683,374,740,356,837,314,839,319,742,361,684,379"/>
+<area shape="rect" id="Node000015" href="$class_nuki_1_1_nuki_ble.html#a25c87dc20f62f69edd692d3560be0d3c" title="Whether there is a connection to the device right now." alt="" coords="805,377,983,403"/>
+<area shape="poly" id="edge27_Node000014_Node000015" title=" " alt="" coords="737,388,789,388,789,393,737,393"/>
+</map>

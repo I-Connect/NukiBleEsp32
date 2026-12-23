@@ -56,6 +56,7 @@ var class_nuki_1_1_nuki_ble =
     [ "prefetchChallenge", "class_nuki_1_1_nuki_ble.html#a1883d4d8bbc6921ae9bfbb6d18671ee7", null ],
     [ "registerBleScanner", "class_nuki_1_1_nuki_ble.html#a5c239070e553f07971d2ccd05406d343", null ],
     [ "registerLogger", "class_nuki_1_1_nuki_ble.html#a1f6919c051fc4952471f8ba3dde16390", null ],
+    [ "requestAccessoryInfo", "class_nuki_1_1_nuki_ble.html#a73eb7d412f39571918739bc15dcf3453", null ],
     [ "requestCalibration", "class_nuki_1_1_nuki_ble.html#a5c80321a4355c9394be7a7de29133c7b", null ],
     [ "requestChallengeAhead", "class_nuki_1_1_nuki_ble.html#a3f9604fac91bcde847b7a7f0deba4f3f", null ],
     [ "requestDailyStatistics", "class_nuki_1_1_nuki_ble.html#a55e5383feb9123d5b711a735422974fd", null ],
