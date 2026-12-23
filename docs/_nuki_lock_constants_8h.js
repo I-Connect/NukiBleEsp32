@@ -116,7 +116,13 @@ var _nuki_lock_constants_8h =
       [ "NukiLock::LoggingType::InitializationRun", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87a3ef869fb69491527aac9612c5b039331", null ],
       [ "NukiLock::LoggingType::KeypadAction", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87af74f4f92bfeb161dde6409f4ced770c5", null ],
       [ "NukiLock::LoggingType::DoorSensor", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87a9272dbb9cfef10ff6cda9beff4335f06", null ],
-      [ "NukiLock::LoggingType::DoorSensorLoggingEnabled", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87af2995020d68d07ec411ecd7b6c9f9366", null ]
+      [ "NukiLock::LoggingType::DoorSensorLoggingEnabled", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87af2995020d68d07ec411ecd7b6c9f9366", null ],
+      [ "NukiLock::LoggingType::DoorSensorWarning", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87a706e03e0703b3383117698fd7b6a5059", null ],
+      [ "NukiLock::LoggingType::KeypadError", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87a0544d6f86655b677e878b25c280216b8", null ],
+      [ "NukiLock::LoggingType::FirmwareUpdate", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87a2fecd27cbca829ded30b4b75434a3325", null ],
+      [ "NukiLock::LoggingType::ResetToDefaults", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87aa89f92c41b6f977b878ec89a0b62632f", null ],
+      [ "NukiLock::LoggingType::FirmwareUpdateError", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87ac9102826a0effe48c4b528f1549904ae", null ],
+      [ "NukiLock::LoggingType::KeypadTheftDetection", "namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87a8cf6c930d37a02bee1e74e3710b966a2", null ]
     ] ],
     [ "NukiLock::MotorSpeed", "namespace_nuki_lock.html#a67430ea10ea567c4a0c81d81e77410a5", [
       [ "NukiLock::MotorSpeed::Standard", "namespace_nuki_lock.html#a67430ea10ea567c4a0c81d81e77410a5aeb6d8ae6f20283755b339c0dc273988b", null ],

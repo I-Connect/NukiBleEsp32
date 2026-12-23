@@ -71,7 +71,7 @@ var NAVTREEINDEX =
 "class_nuki_1_1_nuki_ble.html#af5c530a86b19d15b54d57417e8082ee3",
 "class_nuki_opener_1_1_nuki_opener.html#aeda4cb90d96951662969b5a77560e7f0",
 "namespace_nuki.html#aa7e9e9ff38eb673d2da28d041a2a9bd9",
-"namespace_nuki_opener.html#a4177c1ba41abd209eed76ca85cb40c88a505a83f220c02df2f85c3810cd9ceb38"
+"namespace_nuki_opener.html#a364e90a5f12944cadb2b3c7a7abd2633"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

@@ -1,5 +1,11 @@
 var NAVTREEINDEX4 =
 {
+"namespace_nuki_opener.html#a364e90a5f12944cadb2b3c7a7abd2633":[1,0,2,34],
+"namespace_nuki_opener.html#a3e96f2a12b591da08c015e0ea11fb890":[1,0,2,25],
+"namespace_nuki_opener.html#a3eb4b4e6b42f9dfca328d0e63a8cf7a8":[1,0,2,15],
+"namespace_nuki_opener.html#a4177c1ba41abd209eed76ca85cb40c88":[1,0,2,3],
+"namespace_nuki_opener.html#a4177c1ba41abd209eed76ca85cb40c88a0e22fe7d45f8e5632a4abf369b24e29c":[1,0,2,3,1],
+"namespace_nuki_opener.html#a4177c1ba41abd209eed76ca85cb40c88a4307e7e7986aa21a4b7c3ef2b5e948f6":[1,0,2,3,4],
 "namespace_nuki_opener.html#a4177c1ba41abd209eed76ca85cb40c88a505a83f220c02df2f85c3810cd9ceb38":[1,0,2,3,0],
 "namespace_nuki_opener.html#a4177c1ba41abd209eed76ca85cb40c88a611572ba77cbd55463aeb65f1f77a052":[1,0,2,3,5],
 "namespace_nuki_opener.html#a4177c1ba41abd209eed76ca85cb40c88a78d7ca911f105e3229b0ed465ebdf908":[1,0,2,3,2],
@@ -78,6 +84,7 @@ var NAVTREEINDEX4 =
 "namespace_nuki_opener.html#a6bf8f7b28ff29642c9206fe6fc3e0070":[1,0,2,20],
 "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667d":[1,0,2,8],
 "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667da13052aceaadac2d27d26269dededc2e9":[1,0,2,8,1],
+"namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667da2fecd27cbca829ded30b4b75434a3325":[1,0,2,8,5],
 "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667da84d09a01bd552b4b205c8c2b1d984e55":[1,0,2,8,4],
 "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667daccce994b3a8efcddcc0ea8ebf2677c95":[1,0,2,8,0],
 "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667daf6147c9c9b908be9b52803698be57ad2":[1,0,2,8,2],

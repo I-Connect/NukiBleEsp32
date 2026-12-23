@@ -28,6 +28,7 @@ var searchData=
   ['requestmqttconfigformigration_25',['RequestMqttConfigForMigration',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ad0340cedceba785f9e585750858468c0',1,'Nuki']]],
   ['requestreboot_26',['RequestReboot',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3abc7bd023dcdbf166bf4775b0473c8f64',1,'Nuki']]],
   ['requesttimecontrolentries_27',['RequestTimeControlEntries',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ad97571786db7af83f8d178ecfe92688d',1,'Nuki']]],
-  ['restoreconfig_28',['RestoreConfig',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ad9b3af6038126acc8de62f4630be06dc',1,'Nuki']]],
-  ['rtoactive_29',['RTOactive',['../namespace_nuki_opener.html#a2c0deff06f5a8c511ed86b4340de43a7adfe68a87c1d6ec5528ca88f1edbf865a',1,'NukiOpener']]]
+  ['resettodefaults_28',['ResetToDefaults',['../namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87aa89f92c41b6f977b878ec89a0b62632f',1,'NukiLock']]],
+  ['restoreconfig_29',['RestoreConfig',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ad9b3af6038126acc8de62f4630be06dc',1,'Nuki']]],
+  ['rtoactive_30',['RTOactive',['../namespace_nuki_opener.html#a2c0deff06f5a8c511ed86b4340de43a7adfe68a87c1d6ec5528ca88f1edbf865a',1,'NukiOpener']]]
 ];

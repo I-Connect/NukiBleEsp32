@@ -88,7 +88,8 @@ var namespace_nuki_opener =
       [ "LockAction", "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667da13052aceaadac2d27d26269dededc2e9", null ],
       [ "Calibration", "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667daf6147c9c9b908be9b52803698be57ad2", null ],
       [ "KeypadAction", "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667daf74f4f92bfeb161dde6409f4ced770c5", null ],
-      [ "DoorbellRecognition", "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667da84d09a01bd552b4b205c8c2b1d984e55", null ]
+      [ "DoorbellRecognition", "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667da84d09a01bd552b4b205c8c2b1d984e55", null ],
+      [ "FirmwareUpdate", "namespace_nuki_opener.html#a8da21a4c3713b86b9f1e70f2386e667da2fecd27cbca829ded30b4b75434a3325", null ]
     ] ],
     [ "State", "namespace_nuki_opener.html#a34441b9bfeae74b37f336fd49594c92a", [
       [ "Uninitialized", "namespace_nuki_opener.html#a34441b9bfeae74b37f336fd49594c92aaf704f57ea420275ad51bf55b7dec2c96", null ],

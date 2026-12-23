@@ -27,5 +27,6 @@ var searchData=
   ['doorsensorreport_24',['DoorSensorReport',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ae915ba897f8a92b0dc4571fcf916a198',1,'Nuki']]],
   ['doorsensorstate_25',['DoorSensorState',['../namespace_nuki.html#af435580dd93257235a1cf360358fa0c3',1,'Nuki']]],
   ['doorsensorstatetostring_26',['doorSensorStateToString',['../namespace_nuki_lock.html#abafc6bffb3f0bc0e15762d2c736c1ca9',1,'NukiLock']]],
-  ['doorstateunknown_27',['DoorStateUnknown',['../namespace_nuki.html#af435580dd93257235a1cf360358fa0c3adaf9513f16b00b4c39854f6faafc9395',1,'Nuki']]]
+  ['doorsensorwarning_27',['DoorSensorWarning',['../namespace_nuki_lock.html#a323dcc0a7e4cc1d5acdad59e037f0f87a706e03e0703b3383117698fd7b6a5059',1,'NukiLock']]],
+  ['doorstateunknown_28',['DoorStateUnknown',['../namespace_nuki.html#af435580dd93257235a1cf360358fa0c3adaf9513f16b00b4c39854f6faafc9395',1,'Nuki']]]
 ];
