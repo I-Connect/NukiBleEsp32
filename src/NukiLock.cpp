@@ -707,6 +707,23 @@ Nuki::CmdResult NukiLock::retrieveLogEntries(const uint32_t startIndex, const ui
   return executeAction(action);
 }
 
+Nuki::CmdResult NukiLock::requestGeneralStatistics(GeneralStatistics* retrievedGeneralStatistics) {
+  Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::RequestGeneralStatistics;
+
+  generalStatisticsReceived = false;
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    if (!generalStatisticsReceived) {
+      return Nuki::CmdResult::Failed;
+    }
+    memcpy(retrievedGeneralStatistics, &generalStatistics, sizeof(GeneralStatistics));
+  }
+  return result;
+}
+
 Nuki::CmdResult NukiLock::getAccessoryInfo(const uint8_t accessoryType) {
   return requestAccessoryInfo(accessoryType, nullptr);
 }
@@ -978,6 +995,7 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
       if (!copyPayload(&generalStatistics, sizeof(generalStatistics), 1, data, dataLen, "generalStatistics")) {
         break;
       }
+      generalStatisticsReceived = true;
       if (debugNukiReadableData) {
         logGeneralStatistics(generalStatistics, true, logger);
       }

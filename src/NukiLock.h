@@ -474,6 +474,14 @@ class NukiLock : public Nuki::NukiBle {
     Nuki::CmdResult getAccessoryInfo(const uint8_t accessoryType);
 
     /**
+     * @brief Reads the lock's lifetime counters: lock and unlatch actions, calibrations, the last
+     * reboot and charge dates, unexpected reboots.
+     *
+     * @param retrievedGeneralStatistics filled when the result is Success
+     */
+    Nuki::CmdResult requestGeneralStatistics(GeneralStatistics* retrievedGeneralStatistics);
+
+    /**
      * @brief Scan for WiFi networks
      *
      * @param scanDurationSeconds Amount of seconds to scan for WiFi networks
@@ -565,6 +573,7 @@ class NukiLock : public Nuki::NukiBle {
     WifiConfig wifiConfig;
     WifiConfigForMigration wifiConfigForMigration;
     GeneralStatistics generalStatistics;
+    bool generalStatisticsReceived = false;
     DailyStatistics dailyStatistics;
     DoorSensorConfig doorSensorConfig;
 };
