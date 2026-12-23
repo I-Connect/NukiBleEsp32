@@ -379,7 +379,14 @@ struct __attribute__((packed)) AccessoryInfo {
   uint8_t productVariantDifferentiator = 0;
   uint16_t mostRecentBatteryVoltage = 0;
   uint8_t mostRecentTemperature = 0;
-  //mostRecentEventData
+  // Optional tail, only sent by newer firmware. Type 1 carries 4 bytes, type 2 carries 38.
+  uint8_t mostRecentEventType = 0;
+  uint8_t mostRecentEventData[38] = {0};
+};
+
+// Accessory types for requestAccessoryInfo(). Only the Keypad 2 is known to answer.
+enum class AccessoryType : uint8_t {
+  Keypad2 = 0x05
 };
 
 struct __attribute__((packed)) WifiScanEntry {

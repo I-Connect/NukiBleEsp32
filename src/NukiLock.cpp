@@ -708,15 +708,7 @@ Nuki::CmdResult NukiLock::retrieveLogEntries(const uint32_t startIndex, const ui
 }
 
 Nuki::CmdResult NukiLock::getAccessoryInfo(const uint8_t accessoryType) {
-  Action action;
-  unsigned char payload[1] = {0};
-  memcpy(payload, &accessoryType, 1);
-
-  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
-  action.command = Command::RequestAccessoryInfo;
-  memcpy(action.payload, &payload, sizeof(payload));
-  action.payloadLen = sizeof(payload);
-  return executeAction(action);
+  return requestAccessoryInfo(accessoryType, nullptr);
 }
 
 bool NukiLock::isBatteryCritical() {
@@ -1010,16 +1002,6 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
         logDailyStatistics(dailyStatistics, true, logger);
       }
       printBuffer((byte*)data, dataLen, false, "dailyStatistics", debugNukiHexData, logger);
-      break;
-    }
-    case Command::AccessoryInfo : {
-      if (!copyPayload(&accessoryInfo, sizeof(accessoryInfo), 1, data, dataLen, "accessoryInfo")) {
-        break;
-      }
-      if (debugNukiReadableData) {
-        logAccessoryInfo(accessoryInfo, true, logger);
-      }
-      printBuffer((byte*)data, dataLen, false, "accessoryInfo", debugNukiHexData, logger);
       break;
     }
     case Command::DoorSensorConfig : {

@@ -740,6 +740,28 @@ Nuki::CmdResult NukiBle::requestDailyStatistics() {
   return result;
 }
 
+Nuki::CmdResult NukiBle::requestAccessoryInfo(const uint8_t accessoryType, AccessoryInfo* retrievedAccessoryInfo) {
+  NukiLock::Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::RequestAccessoryInfo;
+  action.payload[0] = accessoryType;
+  action.payloadLen = 1;
+
+  accessoryInfoReceived = false;
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    // A device without that accessory completes the command without sending any data.
+    if (!accessoryInfoReceived) {
+      return Nuki::CmdResult::Failed;
+    }
+    if (retrievedAccessoryInfo != nullptr) {
+      memcpy(retrievedAccessoryInfo, &accessoryInfo, sizeof(AccessoryInfo));
+    }
+  }
+  return result;
+}
+
 Nuki::CmdResult NukiBle::updateKeypadEntry(UpdatedKeypadEntry updatedKeyPadEntry) {
   //TODO verify data validity
   NukiLock::Action action;
@@ -1992,6 +2014,18 @@ void NukiBle::handleReturnMessage(Command returnCode, unsigned char* data, uint1
         logMessageVar("keyPadCodeCount: %d", count);
       }
 
+      break;
+    }
+    case Command::AccessoryInfo : {
+      // copyPayload zeroes the rest: older firmware sends a shorter record, without the event tail.
+      if (!copyPayload(&accessoryInfo, sizeof(accessoryInfo), 1, data, dataLen, "accessoryInfo")) {
+        break;
+      }
+      accessoryInfoReceived = true;
+      if (debugNukiReadableData) {
+        NukiLock::logAccessoryInfo(accessoryInfo, true, logger);
+      }
+      printBuffer((byte*)data, dataLen, false, "accessoryInfo", debugNukiHexData, logger);
       break;
     }
     case Command::FingerprintEntry : {
