@@ -255,6 +255,21 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
     void getFingerprintEntries(std::list<FingerprintEntry>* requestedFingerprintEntries);    
 
     /**
+     * @brief Gives a stored fingerprint another name
+     *
+     * @param fingerprintId the 32 byte id from a FingerprintEntry
+     * @param name at most 20 bytes, zero padded
+     */
+    Nuki::CmdResult updateFingerprintEntry(const uint8_t fingerprintId[32], const uint8_t name[20]);
+
+    /**
+     * @brief Removes a stored fingerprint
+     *
+     * @param fingerprintId the 32 byte id from a FingerprintEntry
+     */
+    Nuki::CmdResult deleteFingerprintEntry(const uint8_t fingerprintId[32]);
+
+    /**
     * @brief Delete a Keypad Entry
     *
     * @param id Id to be deleted

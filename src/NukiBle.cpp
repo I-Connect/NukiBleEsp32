@@ -859,6 +859,29 @@ Nuki::CmdResult NukiBle::retrieveFingerprintEntries() {
   return executeAction(action);
 }
 
+Nuki::CmdResult NukiBle::updateFingerprintEntry(const uint8_t fingerprintId[32], const uint8_t name[20]) {
+  NukiLock::Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::UpdateFingerprintEntry;
+  memcpy(action.payload, fingerprintId, 32);
+  memcpy(&action.payload[32], name, 20);
+  action.payloadLen = 52;
+
+  return executeAction(action);
+}
+
+Nuki::CmdResult NukiBle::deleteFingerprintEntry(const uint8_t fingerprintId[32]) {
+  NukiLock::Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::RemoveFingerprintEntry;
+  memcpy(action.payload, fingerprintId, 32);
+  action.payloadLen = 32;
+
+  return executeAction(action);
+}
+
 Nuki::CmdResult NukiBle::retrieveAuthorizationEntries(const uint16_t offset, const uint16_t count) {
   NukiLock::Action action;
   unsigned char payload[4] = {0};
