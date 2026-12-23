@@ -18,11 +18,13 @@ var searchData=
   ['updateauthorization_15',['UpdateAuthorization',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a973252b3afd23b62da33c09092e2f950',1,'Nuki']]],
   ['updateauthorizationentry_16',['updateAuthorizationEntry',['../class_nuki_1_1_nuki_ble.html#af47efb4e020a327687327ad82963b347',1,'Nuki::NukiBle']]],
   ['updateconnectionstate_17',['updateConnectionState',['../class_nuki_1_1_nuki_ble.html#adb7e6f9ff5c724d74ce074dc2cb7a7bf',1,'Nuki::NukiBle']]],
-  ['updatekeypadcode_18',['UpdateKeypadCode',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4cb35e7aad6fd3b954f39308ec3acc21',1,'Nuki']]],
-  ['updatekeypadentry_19',['updateKeypadEntry',['../class_nuki_1_1_nuki_ble.html#a0f1be2034e079e676a7771dfb775df81',1,'Nuki::NukiBle']]],
-  ['updatetime_20',['UpdateTime',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a7b33ee0ac8480dff8a93c383634996b7',1,'Nuki']]],
-  ['updatetime_21',['updateTime',['../class_nuki_1_1_nuki_ble.html#aac2e6b5ca939d23e8f590519b78df9f1',1,'Nuki::NukiBle']]],
-  ['updatetimecontrolentry_22',['UpdateTimeControlEntry',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4ed64f95dbde67ec6bc0eff55649f616',1,'Nuki']]],
-  ['updatetimecontrolentry_23',['updateTimeControlEntry',['../class_nuki_lock_1_1_nuki_lock.html#a8d1a06e5fa6f5fb06923c74fb8c6f6d7',1,'NukiLock::NukiLock::updateTimeControlEntry()'],['../class_nuki_opener_1_1_nuki_opener.html#ad896a195b57a3961a10497c432bc55ed',1,'NukiOpener::NukiOpener::updateTimeControlEntry()']]],
-  ['use_24',['How to use',['../index.html#autotoc_md1',1,'']]]
+  ['updatefingerprintentry_18',['UpdateFingerprintEntry',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ae65e9bccc6551f52295a363a53f784e4',1,'Nuki']]],
+  ['updatefingerprintentry_19',['updateFingerprintEntry',['../class_nuki_1_1_nuki_ble.html#a88806a3ebd8617a5a56222464984504c',1,'Nuki::NukiBle']]],
+  ['updatekeypadcode_20',['UpdateKeypadCode',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4cb35e7aad6fd3b954f39308ec3acc21',1,'Nuki']]],
+  ['updatekeypadentry_21',['updateKeypadEntry',['../class_nuki_1_1_nuki_ble.html#a0f1be2034e079e676a7771dfb775df81',1,'Nuki::NukiBle']]],
+  ['updatetime_22',['UpdateTime',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a7b33ee0ac8480dff8a93c383634996b7',1,'Nuki']]],
+  ['updatetime_23',['updateTime',['../class_nuki_1_1_nuki_ble.html#aac2e6b5ca939d23e8f590519b78df9f1',1,'Nuki::NukiBle']]],
+  ['updatetimecontrolentry_24',['UpdateTimeControlEntry',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4ed64f95dbde67ec6bc0eff55649f616',1,'Nuki']]],
+  ['updatetimecontrolentry_25',['updateTimeControlEntry',['../class_nuki_lock_1_1_nuki_lock.html#a8d1a06e5fa6f5fb06923c74fb8c6f6d7',1,'NukiLock::NukiLock::updateTimeControlEntry()'],['../class_nuki_opener_1_1_nuki_opener.html#ad896a195b57a3961a10497c432bc55ed',1,'NukiOpener::NukiOpener::updateTimeControlEntry()']]],
+  ['use_26',['How to use',['../index.html#autotoc_md1',1,'']]]
 ];

@@ -116,6 +116,8 @@ var namespace_nuki =
       [ "AccessoryInfo", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3aa0bddae60cc0aa5832e9de8b66b3bc5c", null ],
       [ "RequestAccessoryInfo", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ac5ab5cf92e1cb78c6c63d2825186ac8f", null ],
       [ "DoorSensorReport", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ae915ba897f8a92b0dc4571fcf916a198", null ],
+      [ "UpdateFingerprintEntry", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ae65e9bccc6551f52295a363a53f784e4", null ],
+      [ "RemoveFingerprintEntry", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a966c3487668fbb19240d0a40f91e8d4c", null ],
       [ "RequestFingerprintEntries", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a0275e441cdc075c735e57234989ffb29", null ],
       [ "FingerprintEntry", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4d5201f7f57eea0a9ad1abfe6a2d23e9", null ],
       [ "GetKeypad2Config", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3aef80e57db52c6c637ac7f6bd9f1dec3d", null ],

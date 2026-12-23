@@ -13,7 +13,8 @@ var searchData=
   ['unlockedlnga_10',['UnlockedLnga',['../namespace_nuki_lock.html#a7df30dde7b3bb479eb95acff41247798a71070ad051e2fda8cba5a623f2061dcd',1,'NukiLock']]],
   ['unlocking_11',['Unlocking',['../namespace_nuki_lock.html#a7df30dde7b3bb479eb95acff41247798ae09230fbf406d201b5e434081af16c3d',1,'NukiLock']]],
   ['updateauthorization_12',['UpdateAuthorization',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a973252b3afd23b62da33c09092e2f950',1,'Nuki']]],
-  ['updatekeypadcode_13',['UpdateKeypadCode',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4cb35e7aad6fd3b954f39308ec3acc21',1,'Nuki']]],
-  ['updatetime_14',['UpdateTime',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a7b33ee0ac8480dff8a93c383634996b7',1,'Nuki']]],
-  ['updatetimecontrolentry_15',['UpdateTimeControlEntry',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4ed64f95dbde67ec6bc0eff55649f616',1,'Nuki']]]
+  ['updatefingerprintentry_13',['UpdateFingerprintEntry',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ae65e9bccc6551f52295a363a53f784e4',1,'Nuki']]],
+  ['updatekeypadcode_14',['UpdateKeypadCode',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4cb35e7aad6fd3b954f39308ec3acc21',1,'Nuki']]],
+  ['updatetime_15',['UpdateTime',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a7b33ee0ac8480dff8a93c383634996b7',1,'Nuki']]],
+  ['updatetimecontrolentry_16',['UpdateTimeControlEntry',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a4ed64f95dbde67ec6bc0eff55649f616',1,'Nuki']]]
 ];
