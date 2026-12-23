@@ -201,6 +201,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5c80321a4355c9394be7a7de29133c7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends an calibration (mechanical) request to the lock via BLE.  <br /></td></tr>
 <tr class="memitem:a55e5383feb9123d5b711a735422974fd" id="r_a55e5383feb9123d5b711a735422974fd"><td class="memItemLeft"><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a55e5383feb9123d5b711a735422974fd">requestDailyStatistics</a> ()</td></tr>
 <tr class="memdesc:a55e5383feb9123d5b711a735422974fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends a request for daily statistics to the lock via BLE.  <br /></td></tr>
+<tr class="memitem:ac8877f52926d28f0f91fc65cda7520d6" id="r_ac8877f52926d28f0f91fc65cda7520d6"><td class="memItemLeft"><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac8877f52926d28f0f91fc65cda7520d6">requestKeypad2Config</a> (Keypad2Config *retrievedKeypad2Config)</td></tr>
+<tr class="memdesc:ac8877f52926d28f0f91fc65cda7520d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the settings of the Keypad 2 paired to the lock or opener (LED brightness, battery type, button mode, the action of its back key).  <br /></td></tr>
 <tr class="memitem:a80e616a2f3d29be9d96d5233b9fefa1a" id="r_a80e616a2f3d29be9d96d5233b9fefa1a"><td class="memItemLeft"><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a80e616a2f3d29be9d96d5233b9fefa1a">requestReboot</a> ()</td></tr>
 <tr class="memdesc:a80e616a2f3d29be9d96d5233b9fefa1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sends an reboot request to the lock via BLE.  <br /></td></tr>
 <tr class="memitem:afaa2410c94c76bb2624b4f4c62740da3" id="r_afaa2410c94c76bb2624b4f4c62740da3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afaa2410c94c76bb2624b4f4c62740da3">resetHost</a> ()</td></tr>
@@ -238,6 +240,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a99b0da8b11159f56ca3ab029b90610ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the Event Handler object.  <br /></td></tr>
 <tr class="memitem:a695d57f7315d6aeca701f18171723dd7" id="r_a695d57f7315d6aeca701f18171723dd7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a695d57f7315d6aeca701f18171723dd7">setGeneralTimeout</a> (uint32_t timeoutMs)</td></tr>
 <tr class="memdesc:a695d57f7315d6aeca701f18171723dd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the BLE General Timeout in milliseconds.  <br /></td></tr>
+<tr class="memitem:aac1b291941c6517f2e8bda01db1b2e20" id="r_aac1b291941c6517f2e8bda01db1b2e20"><td class="memItemLeft"><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#aac1b291941c6517f2e8bda01db1b2e20">setKeypad2Config</a> (NewKeypad2Config newKeypad2Config)</td></tr>
+<tr class="memdesc:aac1b291941c6517f2e8bda01db1b2e20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the settings of the Keypad 2 paired to the lock or opener. The device hands them to the keypad the next time the keypad connects (updatePending in the config).  <br /></td></tr>
 <tr class="memitem:a3b81c76b2910c6a0f3016de10d82ca98" id="r_a3b81c76b2910c6a0f3016de10d82ca98"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3b81c76b2910c6a0f3016de10d82ca98">setPower</a> (esp_power_level_t powerLevel)</td></tr>
 <tr class="memdesc:a3b81c76b2910c6a0f3016de10d82ca98"><td class="mdescLeft">&#160;</td><td class="mdescRight">the transmission power.  <br /></td></tr>
 <tr class="memitem:a6603fe4282fcab83f3038400e2c70207" id="r_a6603fe4282fcab83f3038400e2c70207"><td class="memItemLeft"><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6603fe4282fcab83f3038400e2c70207">setSecurityPin</a> (const uint16_t newSecurityPin)</td></tr>
@@ -1948,6 +1952,37 @@ template&lt;typename TDeviceAction&gt; </div>
 
 </div>
 </div>
+<a id="ac8877f52926d28f0f91fc65cda7520d6" name="ac8877f52926d28f0f91fc65cda7520d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8877f52926d28f0f91fc65cda7520d6">&#9670;&#160;</a></span>requestKeypad2Config()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a> Nuki::NukiBle::requestKeypad2Config </td>
+          <td>(</td>
+          <td class="paramtype">Keypad2Config *</td>          <td class="paramname"><span class="paramname"><em>retrievedKeypad2Config</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reads the settings of the Keypad 2 paired to the lock or opener (LED brightness, battery type, button mode, the action of its back key). </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">retrievedKeypad2Config</td><td>filled when the result is Success </td></tr>
+  </table>
+  </dd>
+</dl>
+<div id="dynsection-37" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-37-summary" class="dynsummary">
+</div>
+<div id="dynsection-37-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_ac8877f52926d28f0f91fc65cda7520d6_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a80e616a2f3d29be9d96d5233b9fefa1a" name="a80e616a2f3d29be9d96d5233b9fefa1a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a80e616a2f3d29be9d96d5233b9fefa1a">&#9670;&#160;</a></span>requestReboot()</h2>
 
@@ -1964,10 +1999,10 @@ template&lt;typename TDeviceAction&gt; </div>
 </div><div class="memdoc">
 
 <p>Sends an reboot request to the lock via BLE. </p>
-<div id="dynsection-37" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-37-summary" class="dynsummary">
+<div id="dynsection-38" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-38-summary" class="dynsummary">
 </div>
-<div id="dynsection-37-content" class="dyncontent hidden">
+<div id="dynsection-38-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a80e616a2f3d29be9d96d5233b9fefa1a_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -1989,10 +2024,10 @@ template&lt;typename TDeviceAction&gt; </div>
 </div><div class="memdoc">
 
 <p>Reset BLE host. </p>
-<div id="dynsection-38" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-38-summary" class="dynsummary">
+<div id="dynsection-39" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-39-summary" class="dynsummary">
 </div>
-<div id="dynsection-38-content" class="dyncontent hidden">
+<div id="dynsection-39-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_afaa2410c94c76bb2624b4f4c62740da3_cgraph.svg" width="419" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2025,10 +2060,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </table>
   </dd>
 </dl>
-<div id="dynsection-39" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-39-summary" class="dynsummary">
+<div id="dynsection-40" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-40-summary" class="dynsummary">
 </div>
-<div id="dynsection-39-content" class="dyncontent hidden">
+<div id="dynsection-40-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a0fb824539f7166cc53162e94267f0db0_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2050,10 +2085,10 @@ template&lt;typename TDeviceAction&gt; </div>
 </div><div class="memdoc">
 
 <p>Request the lock via BLE to send the existing fingerprint entries. </p>
-<div id="dynsection-40" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-40-summary" class="dynsummary">
+<div id="dynsection-41" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-41-summary" class="dynsummary">
 </div>
-<div id="dynsection-40-content" class="dyncontent hidden">
+<div id="dynsection-41-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a09d8e99d5b7844e7d125b05770100eb2_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2086,10 +2121,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </table>
   </dd>
 </dl>
-<div id="dynsection-41" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-41-summary" class="dynsummary">
+<div id="dynsection-42" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-42-summary" class="dynsummary">
 </div>
-<div id="dynsection-41-content" class="dyncontent hidden">
+<div id="dynsection-42-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a6f669d52198915978c51ee441aec3c6d_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2409,10 +2444,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </table>
   </dd>
 </dl>
-<div id="dynsection-42" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-42-summary" class="dynsummary">
+<div id="dynsection-43" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-43-summary" class="dynsummary">
 </div>
-<div id="dynsection-42-content" class="dyncontent hidden">
+<div id="dynsection-43-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a99b0da8b11159f56ca3ab029b90610ae_cgraph.svg" width="438" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2440,6 +2475,37 @@ template&lt;typename TDeviceAction&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="aac1b291941c6517f2e8bda01db1b2e20" name="aac1b291941c6517f2e8bda01db1b2e20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac1b291941c6517f2e8bda01db1b2e20">&#9670;&#160;</a></span>setKeypad2Config()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a> Nuki::NukiBle::setKeypad2Config </td>
+          <td>(</td>
+          <td class="paramtype">NewKeypad2Config</td>          <td class="paramname"><span class="paramname"><em>newKeypad2Config</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Writes the settings of the Keypad 2 paired to the lock or opener. The device hands them to the keypad the next time the keypad connects (updatePending in the config). </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">newKeypad2Config</td><td>values out of range are refused with <a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918a8a9918e4657e04fe87aa50481ba89be9">CmdResult::Failed</a> </td></tr>
+  </table>
+  </dd>
+</dl>
+<div id="dynsection-44" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-44-summary" class="dynsummary">
+</div>
+<div id="dynsection-44-content" class="dyncontent hidden">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_aac1b291941c6517f2e8bda01db1b2e20_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
 
 </div>
 </div>
@@ -2501,10 +2567,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a> </dd></dl>
-<div id="dynsection-43" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-43-summary" class="dynsummary">
+<div id="dynsection-45" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-45-summary" class="dynsummary">
 </div>
-<div id="dynsection-43-content" class="dyncontent hidden">
+<div id="dynsection-45-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a6603fe4282fcab83f3038400e2c70207_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2524,10 +2590,10 @@ template&lt;typename TDeviceAction&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div id="dynsection-44" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-44-summary" class="dynsummary">
+<div id="dynsection-46" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-46-summary" class="dynsummary">
 </div>
-<div id="dynsection-44-content" class="dyncontent hidden">
+<div id="dynsection-46-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a451a1cdad186be0bce54af974fa84949_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2579,10 +2645,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div id="dynsection-45" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
-<div id="dynsection-45-summary" class="dynsummary">
+<div id="dynsection-47" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the caller graph for this function:</div>
+<div id="dynsection-47-summary" class="dynsummary">
 </div>
-<div id="dynsection-45-content" class="dyncontent hidden">
+<div id="dynsection-47-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a66178648bbf48b1c5224d1cdae7a751e_icgraph.svg" width="415" height="118"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2604,10 +2670,10 @@ template&lt;typename TDeviceAction&gt; </div>
 </div><div class="memdoc">
 
 <p>Delete stored credentials. </p>
-<div id="dynsection-46" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-46-summary" class="dynsummary">
+<div id="dynsection-48" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-48-summary" class="dynsummary">
 </div>
-<div id="dynsection-46-content" class="dyncontent hidden">
+<div id="dynsection-48-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_ae3380f2d856dc4bd5c414736eb26d61e_cgraph.svg" width="426" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2635,10 +2701,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </table>
   </dd>
 </dl>
-<div id="dynsection-47" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-47-summary" class="dynsummary">
+<div id="dynsection-49" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-49-summary" class="dynsummary">
 </div>
-<div id="dynsection-47-content" class="dyncontent hidden">
+<div id="dynsection-49-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_af47efb4e020a327687327ad82963b347_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2661,10 +2727,10 @@ template&lt;typename TDeviceAction&gt; </div>
 
 <p>checks the time past after last connect/communication sent, if the time past &gt; timeout it will disconnect the BLE connection with the lock so that lock will start sending advertisements. </p>
 <p>This method is optional since the lock will automatically disconnect after approximately 20 seconds. However, the lock might be unresponsive during this time if the connection is stale. For this reason, using this method is advised. If used, this method should be run in loop or a task. </p>
-<div id="dynsection-48" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-48-summary" class="dynsummary">
+<div id="dynsection-50" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-50-summary" class="dynsummary">
 </div>
-<div id="dynsection-48-content" class="dyncontent hidden">
+<div id="dynsection-50-content" class="dyncontent hidden">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_adb7e6f9ff5c724d74ce074dc2cb7a7bf_cgraph.svg" width="446" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -2692,10 +2758,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </table>
   </dd>
 </dl>
-<div id="dynsection-49" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-49-summary" class="dynsummary">
+<div id="dynsection-51" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-51-summary" class="dynsummary">
 </div>
-<div id="dynsection-49-content" class="dyncontent hidden">
+<div id="dynsection-51-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a0f1be2034e079e676a7771dfb775df81_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2723,10 +2789,10 @@ template&lt;typename TDeviceAction&gt; </div>
   </table>
   </dd>
 </dl>
-<div id="dynsection-50" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-50-summary" class="dynsummary">
+<div id="dynsection-52" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-52-summary" class="dynsummary">
 </div>
-<div id="dynsection-50-content" class="dyncontent hidden">
+<div id="dynsection-52-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_aac2e6b5ca939d23e8f590519b78df9f1_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
@@ -2749,10 +2815,10 @@ template&lt;typename TDeviceAction&gt; </div>
 
 <p>Send the verify pincode command via BLE to the lock. This command uses the earlier by <a class="el" href="#ad636dbf0bbe9d6f58b4775b2fddaf64e" title="Saves the pincode on the esp. This pincode is used for sending/setting config via BLE to the lock by ...">saveSecurityPincode()</a> stored pincode. </p>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="namespace_nuki.html#a486931322cf764426f77d97d8c4a5918">Nuki::CmdResult</a> returns success when the pin code is correct (same as stored in the lock) </dd></dl>
-<div id="dynsection-51" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-51-summary" class="dynsummary">
+<div id="dynsection-53" class="dynheader closed"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-53-summary" class="dynsummary">
 </div>
-<div id="dynsection-51-content" class="dyncontent hidden">
+<div id="dynsection-53-content" class="dyncontent hidden">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_nuki_1_1_nuki_ble_a2c962e2c69d9063972790109704dd233_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
