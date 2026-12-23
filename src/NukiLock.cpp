@@ -974,16 +974,6 @@ void NukiLock::handleReturnMessage(Command returnCode, unsigned char* data, uint
       printBuffer((byte*)data, dataLen, false, "wifiConfigForMigration", debugNukiHexData, logger);
       break;
     }
-    case Command::Keypad2Config : {
-      if (!copyPayload(&keypad2Config, sizeof(keypad2Config), 1, data, dataLen, "keypad2Config")) {
-        break;
-      }
-      if (debugNukiReadableData) {
-        logKeypad2Config(keypad2Config, true, logger);
-      }
-      printBuffer((byte*)data, dataLen, false, "keypad2Config", debugNukiHexData, logger);
-      break;
-    }
     case Command::GeneralStatistics : {
       if (!copyPayload(&generalStatistics, sizeof(generalStatistics), 1, data, dataLen, "generalStatistics")) {
         break;

@@ -762,6 +762,37 @@ Nuki::CmdResult NukiBle::requestAccessoryInfo(const uint8_t accessoryType, Acces
   return result;
 }
 
+Nuki::CmdResult NukiBle::requestKeypad2Config(Keypad2Config* retrievedKeypad2Config) {
+  NukiLock::Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallenge;
+  action.command = Command::GetKeypad2Config;
+
+  keypad2ConfigReceived = false;
+  Nuki::CmdResult result = executeAction(action);
+  if (result == Nuki::CmdResult::Success) {
+    if (!keypad2ConfigReceived) {
+      return Nuki::CmdResult::Failed;
+    }
+    memcpy(retrievedKeypad2Config, &keypad2Config, sizeof(Keypad2Config));
+  }
+  return result;
+}
+
+Nuki::CmdResult NukiBle::setKeypad2Config(NewKeypad2Config newKeypad2Config) {
+  if (newKeypad2Config.ledBrightness > 5 || newKeypad2Config.buttonMode > 1 || newKeypad2Config.lockAction > 4) {
+    return Nuki::CmdResult::Failed;
+  }
+  NukiLock::Action action;
+
+  action.cmdType = Nuki::CommandType::CommandWithChallengeAndPin;
+  action.command = Command::SetKeypad2Config;
+  memcpy(action.payload, &newKeypad2Config, sizeof(NewKeypad2Config));
+  action.payloadLen = sizeof(NewKeypad2Config);
+
+  return executeAction(action);
+}
+
 Nuki::CmdResult NukiBle::updateKeypadEntry(UpdatedKeypadEntry updatedKeyPadEntry) {
   //TODO verify data validity
   NukiLock::Action action;
@@ -2026,6 +2057,21 @@ void NukiBle::handleReturnMessage(Command returnCode, unsigned char* data, uint1
         NukiLock::logAccessoryInfo(accessoryInfo, true, logger);
       }
       printBuffer((byte*)data, dataLen, false, "accessoryInfo", debugNukiHexData, logger);
+      break;
+    }
+    case Command::Keypad2Config : {
+      // The fields older firmware leaves out keep their "not sent" value.
+      Keypad2Config received;
+      if (!payloadLongEnough(dataLen, 5, "keypad2Config")) {
+        break;
+      }
+      memcpy(&received, data, dataLen < sizeof(received) ? dataLen : sizeof(received));
+      keypad2Config = received;
+      keypad2ConfigReceived = true;
+      if (debugNukiReadableData) {
+        NukiLock::logKeypad2Config(keypad2Config, true, logger);
+      }
+      printBuffer((byte*)data, dataLen, false, "keypad2Config", debugNukiHexData, logger);
       break;
     }
     case Command::FingerprintEntry : {

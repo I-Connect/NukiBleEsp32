@@ -564,7 +564,6 @@ class NukiLock : public Nuki::NukiBle {
     MqttConfigForMigration mqttConfigForMigration;
     WifiConfig wifiConfig;
     WifiConfigForMigration wifiConfigForMigration;
-    Keypad2Config keypad2Config;
     GeneralStatistics generalStatistics;
     DailyStatistics dailyStatistics;
     DoorSensorConfig doorSensorConfig;
