@@ -39,6 +39,7 @@ var class_nuki_lock_1_1_nuki_lock =
     [ "requestAdvancedConfig", "class_nuki_lock_1_1_nuki_lock.html#aa882f9b3256313bbd45b4269f8c74521", null ],
     [ "requestBatteryReport", "class_nuki_lock_1_1_nuki_lock.html#ac7921a0633e3681d4bb62d8a5ced4446", null ],
     [ "requestConfig", "class_nuki_lock_1_1_nuki_lock.html#ada503f36c737418195f48743658ed372", null ],
+    [ "requestGeneralStatistics", "class_nuki_lock_1_1_nuki_lock.html#ae91c373f6bbb215516f150dcc4adcf28", null ],
     [ "requestKeyTurnerState", "class_nuki_lock_1_1_nuki_lock.html#a28358f24ba27300e6c5098a478e0719e", null ],
     [ "retrieveInternalLogEntries", "class_nuki_lock_1_1_nuki_lock.html#a258002b700deeac812925253cbc578b4", null ],
     [ "retrieveKeyTunerState", "class_nuki_lock_1_1_nuki_lock.html#a3370332602f667df2ee1def8342f79df", null ],
