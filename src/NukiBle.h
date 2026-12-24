@@ -363,6 +363,16 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
     Nuki::CmdResult setKeypad2Config(NewKeypad2Config newKeypad2Config);
 
     /**
+     * @brief Writes the Keypad 2 settings together with the three newer ones. Only for a device
+     * whose Keypad2Config carries them (theftDetection is not 255): an opener takes the short form.
+     *
+     * @param nfcMode as read from Keypad2Config
+     * @param nfcPollingInterval as read from Keypad2Config
+     * @param theftDetection 1 = the keypad disables itself for unknown users when it is moved
+     */
+    Nuki::CmdResult setKeypad2Config(NewKeypad2Config newKeypad2Config, uint8_t nfcMode, uint8_t nfcPollingInterval, uint8_t theftDetection);
+
+    /**
      * @brief Sends the time to be set to the lock via BLE
      *
      * @param time Nuki api based datatype to send
