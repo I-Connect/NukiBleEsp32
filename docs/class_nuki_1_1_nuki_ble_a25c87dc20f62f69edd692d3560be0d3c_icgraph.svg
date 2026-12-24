@@ -495,7 +495,7 @@
 <g id="Node000097" class="node">
 <title>Node97</title>
 <g id="a_Node000097"><a xlink:href="class_nuki_1_1_nuki_ble.html#a55e5383feb9123d5b711a735422974fd" target="_top" xlink:title="Sends a request for daily statistics to the lock via BLE.">
-<polygon fill="white" stroke="#666666" points="363.12,-1195.88 230.12,-1195.88 230.12,-1165.38 363.12,-1165.38 363.12,-1195.88"/>
+<polygon fill="#fff0f0" stroke="red" points="363.12,-1195.88 230.12,-1195.88 230.12,-1165.38 363.12,-1165.38 363.12,-1195.88"/>
 <text text-anchor="start" x="238.12" y="-1182.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::requestDaily</text>
 <text text-anchor="middle" x="296.62" y="-1171.12" font-family="Helvetica,sans-Serif" font-size="10.00">Statistics</text>
 </a>
@@ -510,471 +510,471 @@
 </a>
 </g>
 </g>
-<!-- Node98 -->
-<g id="Node000098" class="node">
-<title>Node98</title>
-<g id="a_Node000098"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#ae91c373f6bbb215516f150dcc4adcf28" target="_top" xlink:title="Reads the lock&#39;s lifetime counters: lock and unlatch actions, calibrations, the last reboot and charg...">
+<!-- Node99 -->
+<g id="Node000099" class="node">
+<title>Node99</title>
+<g id="a_Node000099"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#ae91c373f6bbb215516f150dcc4adcf28" target="_top" xlink:title="Reads the lock&#39;s lifetime counters: lock and unlatch actions, calibrations, the last reboot and charg...">
 <polygon fill="white" stroke="#666666" points="360.5,-1146.88 232.75,-1146.88 232.75,-1116.38 360.5,-1116.38 360.5,-1146.88"/>
 <text text-anchor="start" x="240.75" y="-1133.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
 <text text-anchor="middle" x="296.62" y="-1122.12" font-family="Helvetica,sans-Serif" font-size="10.00">::requestGeneralStatistics</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node98 -->
-<g id="edge78_Node000003_Node000098" class="edge">
-<title>Node3&#45;&gt;Node98</title>
-<g id="a_edge78_Node000003_Node000098"><a xlink:title=" ">
+<!-- Node3&#45;&gt;Node99 -->
+<g id="edge78_Node000003_Node000099" class="edge">
+<title>Node3&#45;&gt;Node99</title>
+<g id="a_edge78_Node000003_Node000099"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M439.24,-1095.44C414.72,-1101.7 384.99,-1109.3 359.11,-1115.91"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="439.82,-1098.9 448.64,-1093.03 438.09,-1092.12 439.82,-1098.9"/>
-</a>
-</g>
-</g>
-<!-- Node99 -->
-<g id="Node000099" class="node">
-<title>Node99</title>
-<g id="a_Node000099"><a xlink:href="class_nuki_1_1_nuki_ble.html#ac8877f52926d28f0f91fc65cda7520d6" target="_top" xlink:title="Reads the settings of the Keypad 2 paired to the lock or opener (LED brightness, battery type,...">
-<polygon fill="white" stroke="#666666" points="371.38,-1097.88 221.88,-1097.88 221.88,-1067.38 371.38,-1067.38 371.38,-1097.88"/>
-<text text-anchor="start" x="229.88" y="-1084.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::requestKeypad2</text>
-<text text-anchor="middle" x="296.62" y="-1073.12" font-family="Helvetica,sans-Serif" font-size="10.00">Config</text>
-</a>
-</g>
-</g>
-<!-- Node3&#45;&gt;Node99 -->
-<g id="edge79_Node000003_Node000099" class="edge">
-<title>Node3&#45;&gt;Node99</title>
-<g id="a_edge79_Node000003_Node000099"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M407.92,-1082.62C395.88,-1082.62 383.54,-1082.62 371.67,-1082.62"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="407.82,-1086.13 417.82,-1082.63 407.82,-1079.13 407.82,-1086.13"/>
 </a>
 </g>
 </g>
 <!-- Node100 -->
 <g id="Node000100" class="node">
 <title>Node100</title>
-<g id="a_Node000100"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a28358f24ba27300e6c5098a478e0719e" target="_top" xlink:title="Requests keyturner state from Lock via BLE.">
-<polygon fill="white" stroke="#666666" points="356.75,-1048.88 236.5,-1048.88 236.5,-1018.38 356.75,-1018.38 356.75,-1048.88"/>
-<text text-anchor="start" x="244.5" y="-1035.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
-<text text-anchor="middle" x="296.62" y="-1024.12" font-family="Helvetica,sans-Serif" font-size="10.00">::requestKeyTurnerState</text>
+<g id="a_Node000100"><a xlink:href="class_nuki_1_1_nuki_ble.html#ac8877f52926d28f0f91fc65cda7520d6" target="_top" xlink:title="Reads the settings of the Keypad 2 paired to the lock or opener (LED brightness, battery type,...">
+<polygon fill="white" stroke="#666666" points="371.38,-1097.88 221.88,-1097.88 221.88,-1067.38 371.38,-1067.38 371.38,-1097.88"/>
+<text text-anchor="start" x="229.88" y="-1084.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::requestKeypad2</text>
+<text text-anchor="middle" x="296.62" y="-1073.12" font-family="Helvetica,sans-Serif" font-size="10.00">Config</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node100 -->
-<g id="edge80_Node000003_Node000100" class="edge">
+<g id="edge79_Node000003_Node000100" class="edge">
 <title>Node3&#45;&gt;Node100</title>
-<g id="a_edge80_Node000003_Node000100"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M439.01,-1069.75C413.94,-1063.35 383.47,-1055.56 357.25,-1048.86"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="438.09,-1073.13 448.64,-1072.22 439.82,-1066.35 438.09,-1073.13"/>
+<g id="a_edge79_Node000003_Node000100"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M407.92,-1082.62C395.88,-1082.62 383.54,-1082.62 371.67,-1082.62"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="407.82,-1086.13 417.82,-1082.63 407.82,-1079.13 407.82,-1086.13"/>
 </a>
 </g>
 </g>
 <!-- Node101 -->
 <g id="Node000101" class="node">
 <title>Node101</title>
-<g id="a_Node000101"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#a713fc8bdd7e02e2f62d7d29150c3fb36" target="_top" xlink:title="Requests keyturner state from Opener via BLE.">
-<polygon fill="white" stroke="#666666" points="358.62,-999.88 234.62,-999.88 234.62,-969.38 358.62,-969.38 358.62,-999.88"/>
-<text text-anchor="start" x="242.62" y="-986.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
-<text text-anchor="middle" x="296.62" y="-975.12" font-family="Helvetica,sans-Serif" font-size="10.00">::requestOpenerState</text>
+<g id="a_Node000101"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a28358f24ba27300e6c5098a478e0719e" target="_top" xlink:title="Requests keyturner state from Lock via BLE.">
+<polygon fill="white" stroke="#666666" points="356.75,-1048.88 236.5,-1048.88 236.5,-1018.38 356.75,-1018.38 356.75,-1048.88"/>
+<text text-anchor="start" x="244.5" y="-1035.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
+<text text-anchor="middle" x="296.62" y="-1024.12" font-family="Helvetica,sans-Serif" font-size="10.00">::requestKeyTurnerState</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node101 -->
-<g id="edge81_Node000003_Node000101" class="edge">
+<g id="edge80_Node000003_Node000101" class="edge">
 <title>Node3&#45;&gt;Node101</title>
-<g id="a_edge81_Node000003_Node000101"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M469.1,-1065.63C448.69,-1049.27 415.73,-1024.82 383.75,-1009.62 375.88,-1005.88 367.32,-1002.58 358.77,-999.71"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="466.67,-1068.16 476.63,-1071.77 471.09,-1062.74 466.67,-1068.16"/>
+<g id="a_edge80_Node000003_Node000101"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M439.01,-1069.75C413.94,-1063.35 383.47,-1055.56 357.25,-1048.86"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="438.09,-1073.13 448.64,-1072.22 439.82,-1066.35 438.09,-1073.13"/>
 </a>
 </g>
 </g>
 <!-- Node102 -->
 <g id="Node000102" class="node">
 <title>Node102</title>
-<g id="a_Node000102"><a xlink:href="class_nuki_1_1_nuki_ble.html#a80e616a2f3d29be9d96d5233b9fefa1a" target="_top" xlink:title="Sends an reboot request to the lock via BLE.">
-<polygon fill="white" stroke="#666666" points="368,-951.25 225.25,-951.25 225.25,-932 368,-932 368,-951.25"/>
-<text text-anchor="middle" x="296.62" y="-937.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::requestReboot</text>
+<g id="a_Node000102"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#a713fc8bdd7e02e2f62d7d29150c3fb36" target="_top" xlink:title="Requests keyturner state from Opener via BLE.">
+<polygon fill="white" stroke="#666666" points="358.62,-999.88 234.62,-999.88 234.62,-969.38 358.62,-969.38 358.62,-999.88"/>
+<text text-anchor="start" x="242.62" y="-986.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
+<text text-anchor="middle" x="296.62" y="-975.12" font-family="Helvetica,sans-Serif" font-size="10.00">::requestOpenerState</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node102 -->
-<g id="edge82_Node000003_Node000102" class="edge">
+<g id="edge81_Node000003_Node000102" class="edge">
 <title>Node3&#45;&gt;Node102</title>
-<g id="a_edge82_Node000003_Node000102"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M478.21,-1063.21C461.39,-1035.83 426.89,-986.32 383.75,-960.62 377.7,-957.02 371.04,-954.1 364.19,-951.73"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="475.05,-1064.75 483.18,-1071.54 481.06,-1061.16 475.05,-1064.75"/>
+<g id="a_edge81_Node000003_Node000102"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M469.1,-1065.63C448.69,-1049.27 415.73,-1024.82 383.75,-1009.62 375.88,-1005.88 367.32,-1002.58 358.77,-999.71"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="466.67,-1068.16 476.63,-1071.77 471.09,-1062.74 466.67,-1068.16"/>
 </a>
 </g>
 </g>
 <!-- Node103 -->
 <g id="Node000103" class="node">
 <title>Node103</title>
-<g id="a_Node000103"><a xlink:href="class_nuki_1_1_nuki_ble.html#a0fb824539f7166cc53162e94267f0db0" target="_top" xlink:title="Request the lock via BLE to send the existing authorizationentries.">
-<polygon fill="white" stroke="#666666" points="380.75,-913.88 212.5,-913.88 212.5,-883.38 380.75,-883.38 380.75,-913.88"/>
-<text text-anchor="start" x="220.5" y="-900.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::retrieveAuthorization</text>
-<text text-anchor="middle" x="296.62" y="-889.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entries</text>
+<g id="a_Node000103"><a xlink:href="class_nuki_1_1_nuki_ble.html#a80e616a2f3d29be9d96d5233b9fefa1a" target="_top" xlink:title="Sends an reboot request to the lock via BLE.">
+<polygon fill="white" stroke="#666666" points="368,-951.25 225.25,-951.25 225.25,-932 368,-932 368,-951.25"/>
+<text text-anchor="middle" x="296.62" y="-937.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::requestReboot</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node103 -->
-<g id="edge83_Node000003_Node000103" class="edge">
+<g id="edge82_Node000003_Node000103" class="edge">
 <title>Node3&#45;&gt;Node103</title>
-<g id="a_edge83_Node000003_Node000103"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M481.45,-1061.98C467.22,-1027.72 434.05,-959.26 383.75,-922.62 379.36,-919.43 374.56,-916.65 369.54,-914.25"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="478.16,-1063.18 485.12,-1071.16 484.65,-1060.58 478.16,-1063.18"/>
+<g id="a_edge82_Node000003_Node000103"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M478.21,-1063.21C461.39,-1035.83 426.89,-986.32 383.75,-960.62 377.7,-957.02 371.04,-954.1 364.19,-951.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="475.05,-1064.75 483.18,-1071.54 481.06,-1061.16 475.05,-1064.75"/>
 </a>
 </g>
 </g>
 <!-- Node104 -->
 <g id="Node000104" class="node">
 <title>Node104</title>
-<g id="a_Node000104"><a xlink:href="class_nuki_1_1_nuki_ble.html#a09d8e99d5b7844e7d125b05770100eb2" target="_top" xlink:title="Request the lock via BLE to send the existing fingerprint entries.">
-<polygon fill="white" stroke="#666666" points="375.5,-864.88 217.75,-864.88 217.75,-834.38 375.5,-834.38 375.5,-864.88"/>
-<text text-anchor="start" x="225.75" y="-851.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::retrieveFingerprint</text>
-<text text-anchor="middle" x="296.62" y="-840.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entries</text>
+<g id="a_Node000104"><a xlink:href="class_nuki_1_1_nuki_ble.html#a0fb824539f7166cc53162e94267f0db0" target="_top" xlink:title="Request the lock via BLE to send the existing authorizationentries.">
+<polygon fill="white" stroke="#666666" points="380.75,-913.88 212.5,-913.88 212.5,-883.38 380.75,-883.38 380.75,-913.88"/>
+<text text-anchor="start" x="220.5" y="-900.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::retrieveAuthorization</text>
+<text text-anchor="middle" x="296.62" y="-889.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node104 -->
-<g id="edge84_Node000003_Node000104" class="edge">
+<g id="edge83_Node000003_Node000104" class="edge">
 <title>Node3&#45;&gt;Node104</title>
-<g id="a_edge84_Node000003_Node000104"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M484.64,-1061.57C474.1,-1019.57 444.66,-925.07 383.75,-874.62 379.43,-871.05 374.63,-867.99 369.56,-865.36"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="481.2,-1062.22 486.92,-1071.13 488.01,-1060.59 481.2,-1062.22"/>
+<g id="a_edge83_Node000003_Node000104"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M481.45,-1061.98C467.22,-1027.72 434.05,-959.26 383.75,-922.62 379.36,-919.43 374.56,-916.65 369.54,-914.25"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="478.16,-1063.18 485.12,-1071.16 484.65,-1060.58 478.16,-1063.18"/>
 </a>
 </g>
 </g>
 <!-- Node105 -->
 <g id="Node000105" class="node">
 <title>Node105</title>
-<g id="a_Node000105"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a258002b700deeac812925253cbc578b4" target="_top" xlink:title="Request the lock via BLE to send the internal log entries.">
-<polygon fill="white" stroke="#666666" points="362.38,-815.88 230.88,-815.88 230.88,-785.38 362.38,-785.38 362.38,-815.88"/>
-<text text-anchor="start" x="238.88" y="-802.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
-<text text-anchor="middle" x="296.62" y="-791.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveInternalLogEntries</text>
+<g id="a_Node000105"><a xlink:href="class_nuki_1_1_nuki_ble.html#a09d8e99d5b7844e7d125b05770100eb2" target="_top" xlink:title="Request the lock via BLE to send the existing fingerprint entries.">
+<polygon fill="white" stroke="#666666" points="375.5,-864.88 217.75,-864.88 217.75,-834.38 375.5,-834.38 375.5,-864.88"/>
+<text text-anchor="start" x="225.75" y="-851.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::retrieveFingerprint</text>
+<text text-anchor="middle" x="296.62" y="-840.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node105 -->
-<g id="edge85_Node000003_Node000105" class="edge">
+<g id="edge84_Node000003_Node000105" class="edge">
 <title>Node3&#45;&gt;Node105</title>
-<g id="a_edge85_Node000003_Node000105"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M486.88,-1061.47C479.98,-1012.49 456.07,-890.57 383.75,-825.62 377.61,-820.11 370.32,-815.81 362.62,-812.45"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="483.4,-1061.79 488.16,-1071.25 490.34,-1060.89 483.4,-1061.79"/>
+<g id="a_edge84_Node000003_Node000105"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M484.64,-1061.57C474.1,-1019.57 444.66,-925.07 383.75,-874.62 379.43,-871.05 374.63,-867.99 369.56,-865.36"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="481.2,-1062.22 486.92,-1071.13 488.01,-1060.59 481.2,-1062.22"/>
 </a>
 </g>
 </g>
 <!-- Node106 -->
 <g id="Node000106" class="node">
 <title>Node106</title>
-<g id="a_Node000106"><a xlink:href="class_nuki_1_1_nuki_ble.html#a6f669d52198915978c51ee441aec3c6d" target="_top" xlink:title="Request the lock via BLE to send the existing keypad entries.">
-<polygon fill="white" stroke="#666666" points="368.75,-766.88 224.5,-766.88 224.5,-736.38 368.75,-736.38 368.75,-766.88"/>
-<text text-anchor="start" x="232.5" y="-753.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::retrieveKeypad</text>
-<text text-anchor="middle" x="296.62" y="-742.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entries</text>
+<g id="a_Node000106"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a258002b700deeac812925253cbc578b4" target="_top" xlink:title="Request the lock via BLE to send the internal log entries.">
+<polygon fill="white" stroke="#666666" points="362.38,-815.88 230.88,-815.88 230.88,-785.38 362.38,-785.38 362.38,-815.88"/>
+<text text-anchor="start" x="238.88" y="-802.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
+<text text-anchor="middle" x="296.62" y="-791.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveInternalLogEntries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node106 -->
-<g id="edge86_Node000003_Node000106" class="edge">
+<g id="edge85_Node000003_Node000106" class="edge">
 <title>Node3&#45;&gt;Node106</title>
-<g id="a_edge86_Node000003_Node000106"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.46,-1061.29C484.91,-1005.92 467.62,-856.42 383.75,-776.62 379.35,-772.44 374.29,-768.95 368.88,-766.04"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="484.96,-1061.4 488.99,-1071.19 491.95,-1061.02 484.96,-1061.4"/>
+<g id="a_edge85_Node000003_Node000106"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M486.88,-1061.47C479.98,-1012.49 456.07,-890.57 383.75,-825.62 377.61,-820.11 370.32,-815.81 362.62,-812.45"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="483.4,-1061.79 488.16,-1071.25 490.34,-1060.89 483.4,-1061.79"/>
 </a>
 </g>
 </g>
 <!-- Node107 -->
 <g id="Node000107" class="node">
 <title>Node107</title>
-<g id="a_Node000107"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#ad0565f3fa1079f9ecfdd195e69c59699" target="_top" xlink:title="Request the lock via BLE to send the log entries.">
-<polygon fill="white" stroke="#666666" points="348.88,-717.88 244.38,-717.88 244.38,-687.38 348.88,-687.38 348.88,-717.88"/>
-<text text-anchor="start" x="252.38" y="-704.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
-<text text-anchor="middle" x="296.62" y="-693.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveLogEntries</text>
+<g id="a_Node000107"><a xlink:href="class_nuki_1_1_nuki_ble.html#a6f669d52198915978c51ee441aec3c6d" target="_top" xlink:title="Request the lock via BLE to send the existing keypad entries.">
+<polygon fill="white" stroke="#666666" points="368.75,-766.88 224.5,-766.88 224.5,-736.38 368.75,-736.38 368.75,-766.88"/>
+<text text-anchor="start" x="232.5" y="-753.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::retrieveKeypad</text>
+<text text-anchor="middle" x="296.62" y="-742.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node107 -->
-<g id="edge87_Node000003_Node000107" class="edge">
+<g id="edge86_Node000003_Node000107" class="edge">
 <title>Node3&#45;&gt;Node107</title>
-<g id="a_edge87_Node000003_Node000107"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M489.65,-1061.24C489.22,-1000.06 479.38,-822.62 383.75,-727.62 374.36,-718.3 361.71,-712.41 349,-708.7"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="486.15,-1061.23 489.62,-1071.24 493.15,-1061.25 486.15,-1061.23"/>
+<g id="a_edge86_Node000003_Node000107"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.46,-1061.29C484.91,-1005.92 467.62,-856.42 383.75,-776.62 379.35,-772.44 374.29,-768.95 368.88,-766.04"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="484.96,-1061.4 488.99,-1071.19 491.95,-1061.02 484.96,-1061.4"/>
 </a>
 </g>
 </g>
 <!-- Node108 -->
 <g id="Node000108" class="node">
 <title>Node108</title>
-<g id="a_Node000108"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#a12ff0e23685b3acb66e6bb0b0a313dda" target="_top" xlink:title="Request the opener via BLE to send the log entries.">
-<polygon fill="white" stroke="#666666" points="358.62,-668.88 234.62,-668.88 234.62,-638.38 358.62,-638.38 358.62,-668.88"/>
-<text text-anchor="start" x="242.62" y="-655.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
-<text text-anchor="middle" x="296.62" y="-644.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveLogEntries</text>
+<g id="a_Node000108"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#ad0565f3fa1079f9ecfdd195e69c59699" target="_top" xlink:title="Request the lock via BLE to send the log entries.">
+<polygon fill="white" stroke="#666666" points="348.88,-717.88 244.38,-717.88 244.38,-687.38 348.88,-687.38 348.88,-717.88"/>
+<text text-anchor="start" x="252.38" y="-704.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
+<text text-anchor="middle" x="296.62" y="-693.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveLogEntries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node108 -->
-<g id="edge88_Node000003_Node000108" class="edge">
+<g id="edge87_Node000003_Node000108" class="edge">
 <title>Node3&#45;&gt;Node108</title>
-<g id="a_edge88_Node000003_Node000108"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M486.65,-1061.71C476.51,-987.06 438.73,-735.09 383.75,-678.62 376.91,-671.6 368.22,-666.51 359,-662.84"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="483.14,-1061.87 487.93,-1071.32 490.08,-1060.94 483.14,-1061.87"/>
+<g id="a_edge87_Node000003_Node000108"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M489.65,-1061.24C489.22,-1000.06 479.38,-822.62 383.75,-727.62 374.36,-718.3 361.71,-712.41 349,-708.7"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="486.15,-1061.23 489.62,-1071.24 493.15,-1061.25 486.15,-1061.23"/>
 </a>
 </g>
 </g>
 <!-- Node109 -->
 <g id="Node000109" class="node">
 <title>Node109</title>
-<g id="a_Node000109"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#ad0fe612a007b920f8e97888c1a3077da" target="_top" xlink:title="Request the lock via BLE to send the existing time control entries.">
-<polygon fill="white" stroke="#666666" points="364.25,-619.88 229,-619.88 229,-589.38 364.25,-589.38 364.25,-619.88"/>
-<text text-anchor="start" x="237" y="-606.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
-<text text-anchor="middle" x="296.62" y="-595.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveTimeControlEntries</text>
+<g id="a_Node000109"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#a12ff0e23685b3acb66e6bb0b0a313dda" target="_top" xlink:title="Request the opener via BLE to send the log entries.">
+<polygon fill="white" stroke="#666666" points="358.62,-668.88 234.62,-668.88 234.62,-638.38 358.62,-638.38 358.62,-668.88"/>
+<text text-anchor="start" x="242.62" y="-655.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
+<text text-anchor="middle" x="296.62" y="-644.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveLogEntries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node109 -->
-<g id="edge89_Node000003_Node000109" class="edge">
+<g id="edge88_Node000003_Node000109" class="edge">
 <title>Node3&#45;&gt;Node109</title>
-<g id="a_edge89_Node000003_Node000109"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M487.29,-1061.82C478.87,-981.64 444.79,-694.02 383.75,-629.62 378.29,-623.86 371.58,-619.4 364.35,-615.96"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="483.77,-1061.74 488.27,-1071.33 490.73,-1061.02 483.77,-1061.74"/>
+<g id="a_edge88_Node000003_Node000109"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M486.65,-1061.71C476.51,-987.06 438.73,-735.09 383.75,-678.62 376.91,-671.6 368.22,-666.51 359,-662.84"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="483.14,-1061.87 487.93,-1071.32 490.08,-1060.94 483.14,-1061.87"/>
 </a>
 </g>
 </g>
 <!-- Node110 -->
 <g id="Node000110" class="node">
 <title>Node110</title>
-<g id="a_Node000110"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#a298e1bfe615f74c61af6e9c4d540e188" target="_top" xlink:title="Request the opener via BLE to send the existing time control entries.">
-<polygon fill="white" stroke="#666666" points="364.25,-570.88 229,-570.88 229,-540.38 364.25,-540.38 364.25,-570.88"/>
-<text text-anchor="start" x="237" y="-557.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
-<text text-anchor="middle" x="296.62" y="-546.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveTimeControlEntries</text>
+<g id="a_Node000110"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#ad0fe612a007b920f8e97888c1a3077da" target="_top" xlink:title="Request the lock via BLE to send the existing time control entries.">
+<polygon fill="white" stroke="#666666" points="364.25,-619.88 229,-619.88 229,-589.38 364.25,-589.38 364.25,-619.88"/>
+<text text-anchor="start" x="237" y="-606.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
+<text text-anchor="middle" x="296.62" y="-595.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveTimeControlEntries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node110 -->
-<g id="edge90_Node000003_Node000110" class="edge">
+<g id="edge89_Node000003_Node000110" class="edge">
 <title>Node3&#45;&gt;Node110</title>
-<g id="a_edge90_Node000003_Node000110"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M487.76,-1061.26C480.81,-974.9 450.72,-652.83 383.75,-580.62 378.35,-574.8 371.68,-570.31 364.47,-566.84"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="484.26,-1061.42 488.53,-1071.12 491.24,-1060.88 484.26,-1061.42"/>
+<g id="a_edge89_Node000003_Node000110"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M487.29,-1061.82C478.87,-981.64 444.79,-694.02 383.75,-629.62 378.29,-623.86 371.58,-619.4 364.35,-615.96"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="483.77,-1061.74 488.27,-1071.33 490.73,-1061.02 483.77,-1061.74"/>
 </a>
 </g>
 </g>
 <!-- Node111 -->
 <g id="Node000111" class="node">
 <title>Node111</title>
-<g id="a_Node000111"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a87a78b41f81a3cfef26a523eb0576b48" target="_top" xlink:title="Scan for WiFi networks.">
-<polygon fill="white" stroke="#666666" points="348.88,-521.88 244.38,-521.88 244.38,-491.38 348.88,-491.38 348.88,-521.88"/>
-<text text-anchor="start" x="252.38" y="-508.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
-<text text-anchor="middle" x="296.62" y="-497.12" font-family="Helvetica,sans-Serif" font-size="10.00">::scanWifi</text>
+<g id="a_Node000111"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#a298e1bfe615f74c61af6e9c4d540e188" target="_top" xlink:title="Request the opener via BLE to send the existing time control entries.">
+<polygon fill="white" stroke="#666666" points="364.25,-570.88 229,-570.88 229,-540.38 364.25,-540.38 364.25,-570.88"/>
+<text text-anchor="start" x="237" y="-557.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
+<text text-anchor="middle" x="296.62" y="-546.12" font-family="Helvetica,sans-Serif" font-size="10.00">::retrieveTimeControlEntries</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node111 -->
-<g id="edge91_Node000003_Node000111" class="edge">
+<g id="edge90_Node000003_Node000111" class="edge">
 <title>Node3&#45;&gt;Node111</title>
-<g id="a_edge91_Node000003_Node000111"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.19,-1061.25C482.7,-969.73 456.82,-611.83 383.75,-531.62 374.73,-521.73 362.05,-515.66 349.19,-511.96"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="484.69,-1061.26 488.76,-1071.04 491.67,-1060.86 484.69,-1061.26"/>
+<g id="a_edge90_Node000003_Node000111"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M487.76,-1061.26C480.81,-974.9 450.72,-652.83 383.75,-580.62 378.35,-574.8 371.68,-570.31 364.47,-566.84"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="484.26,-1061.42 488.53,-1071.12 491.24,-1060.88 484.26,-1061.42"/>
 </a>
 </g>
 </g>
 <!-- Node112 -->
 <g id="Node000112" class="node">
 <title>Node112</title>
-<g id="a_Node000112"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#aa09e358c25ac43dbd87678b307a681ad" target="_top" xlink:title="Reports the door sensor state to the lock.">
-<polygon fill="white" stroke="#666666" points="350.75,-472.88 242.5,-472.88 242.5,-442.38 350.75,-442.38 350.75,-472.88"/>
-<text text-anchor="start" x="250.5" y="-459.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
-<text text-anchor="middle" x="296.62" y="-448.12" font-family="Helvetica,sans-Serif" font-size="10.00">::setDoorSensorState</text>
+<g id="a_Node000112"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a87a78b41f81a3cfef26a523eb0576b48" target="_top" xlink:title="Scan for WiFi networks.">
+<polygon fill="white" stroke="#666666" points="348.88,-521.88 244.38,-521.88 244.38,-491.38 348.88,-491.38 348.88,-521.88"/>
+<text text-anchor="start" x="252.38" y="-508.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
+<text text-anchor="middle" x="296.62" y="-497.12" font-family="Helvetica,sans-Serif" font-size="10.00">::scanWifi</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node112 -->
-<g id="edge92_Node000003_Node000112" class="edge">
+<g id="edge91_Node000003_Node000112" class="edge">
 <title>Node3&#45;&gt;Node112</title>
-<g id="a_edge92_Node000003_Node000112"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.56,-1061.23C484.43,-964.73 462.93,-570.88 383.75,-482.62 375.22,-473.12 363.32,-467.14 351.09,-463.4"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="485.05,-1061.23 488.96,-1071.08 492.05,-1060.95 485.05,-1061.23"/>
+<g id="a_edge91_Node000003_Node000112"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.19,-1061.25C482.7,-969.73 456.82,-611.83 383.75,-531.62 374.73,-521.73 362.05,-515.66 349.19,-511.96"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="484.69,-1061.26 488.76,-1071.04 491.67,-1060.86 484.69,-1061.26"/>
 </a>
 </g>
 </g>
 <!-- Node113 -->
 <g id="Node000113" class="node">
 <title>Node113</title>
-<g id="a_Node000113"><a xlink:href="class_nuki_1_1_nuki_ble.html#aac1b291941c6517f2e8bda01db1b2e20" target="_top" xlink:title="Writes the settings of the Keypad 2 paired to the lock or opener. The device hands them to the keypad...">
-<polygon fill="white" stroke="#666666" points="362,-423.88 231.25,-423.88 231.25,-393.38 362,-393.38 362,-423.88"/>
-<text text-anchor="start" x="239.25" y="-410.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::setKeypad2</text>
-<text text-anchor="middle" x="296.62" y="-399.12" font-family="Helvetica,sans-Serif" font-size="10.00">Config</text>
+<g id="a_Node000113"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#aa09e358c25ac43dbd87678b307a681ad" target="_top" xlink:title="Reports the door sensor state to the lock.">
+<polygon fill="white" stroke="#666666" points="350.75,-472.88 242.5,-472.88 242.5,-442.38 350.75,-442.38 350.75,-472.88"/>
+<text text-anchor="start" x="250.5" y="-459.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
+<text text-anchor="middle" x="296.62" y="-448.12" font-family="Helvetica,sans-Serif" font-size="10.00">::setDoorSensorState</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node113 -->
-<g id="edge93_Node000003_Node000113" class="edge">
+<g id="edge92_Node000003_Node000113" class="edge">
 <title>Node3&#45;&gt;Node113</title>
-<g id="a_edge93_Node000003_Node000113"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.87,-1061.44C486.06,-960.58 469.13,-530.03 383.75,-433.62 377.87,-426.98 370.33,-422.06 362.18,-418.42"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="485.37,-1061.32 489.13,-1071.23 492.37,-1061.14 485.37,-1061.32"/>
+<g id="a_edge92_Node000003_Node000113"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.56,-1061.23C484.43,-964.73 462.93,-570.88 383.75,-482.62 375.22,-473.12 363.32,-467.14 351.09,-463.4"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="485.05,-1061.23 488.96,-1071.08 492.05,-1060.95 485.05,-1061.23"/>
 </a>
 </g>
 </g>
 <!-- Node114 -->
 <g id="Node000114" class="node">
 <title>Node114</title>
-<g id="a_Node000114"><a xlink:href="class_nuki_1_1_nuki_ble.html#a6603fe4282fcab83f3038400e2c70207" target="_top" xlink:title="Send the new pincode command to the lock via BLE (this command uses the earlier by saveSecurityPincod...">
-<polygon fill="white" stroke="#666666" points="368,-375.25 225.25,-375.25 225.25,-356 368,-356 368,-375.25"/>
-<text text-anchor="middle" x="296.62" y="-361.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::setSecurityPin</text>
+<g id="a_Node000114"><a xlink:href="class_nuki_1_1_nuki_ble.html#aac1b291941c6517f2e8bda01db1b2e20" target="_top" xlink:title="Writes the settings of the Keypad 2 paired to the lock or opener. The device hands them to the keypad...">
+<polygon fill="white" stroke="#666666" points="362,-423.88 231.25,-423.88 231.25,-393.38 362,-393.38 362,-423.88"/>
+<text text-anchor="start" x="239.25" y="-410.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::setKeypad2</text>
+<text text-anchor="middle" x="296.62" y="-399.12" font-family="Helvetica,sans-Serif" font-size="10.00">Config</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node114 -->
-<g id="edge94_Node000003_Node000114" class="edge">
+<g id="edge93_Node000003_Node000114" class="edge">
 <title>Node3&#45;&gt;Node114</title>
-<g id="a_edge94_Node000003_Node000114"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M489.27,-1061.74C488.33,-956.59 478.78,-486.24 383.75,-384.62 379.36,-379.93 374.09,-376.26 368.35,-373.41"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="485.77,-1061.45 489.34,-1071.42 492.77,-1061.4 485.77,-1061.45"/>
+<g id="a_edge93_Node000003_Node000114"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.87,-1061.44C486.06,-960.58 469.13,-530.03 383.75,-433.62 377.87,-426.98 370.33,-422.06 362.18,-418.42"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="485.37,-1061.32 489.13,-1071.23 492.37,-1061.14 485.37,-1061.32"/>
 </a>
 </g>
 </g>
 <!-- Node115 -->
 <g id="Node000115" class="node">
 <title>Node115</title>
-<g id="a_Node000115"><a xlink:href="class_nuki_1_1_nuki_ble.html#a451a1cdad186be0bce54af974fa84949" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="360.88,-338.25 232.38,-338.25 232.38,-319 360.88,-319 360.88,-338.25"/>
-<text text-anchor="middle" x="296.62" y="-324.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::setUltraPin</text>
+<g id="a_Node000115"><a xlink:href="class_nuki_1_1_nuki_ble.html#a6603fe4282fcab83f3038400e2c70207" target="_top" xlink:title="Send the new pincode command to the lock via BLE (this command uses the earlier by saveSecurityPincod...">
+<polygon fill="white" stroke="#666666" points="368,-375.25 225.25,-375.25 225.25,-356 368,-356 368,-375.25"/>
+<text text-anchor="middle" x="296.62" y="-361.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::setSecurityPin</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node115 -->
-<g id="edge95_Node000003_Node000115" class="edge">
+<g id="edge94_Node000003_Node000115" class="edge">
 <title>Node3&#45;&gt;Node115</title>
-<g id="a_edge95_Node000003_Node000115"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M489.48,-1061.27C489.54,-951.72 484.23,-453.7 383.75,-346.62 377.58,-340.05 369.68,-335.55 361.18,-332.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="485.98,-1061.13 489.45,-1071.14 492.98,-1061.15 485.98,-1061.13"/>
+<g id="a_edge94_Node000003_Node000115"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M489.27,-1061.74C488.33,-956.59 478.78,-486.24 383.75,-384.62 379.36,-379.93 374.09,-376.26 368.35,-373.41"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="485.77,-1061.45 489.34,-1071.42 492.77,-1061.4 485.77,-1061.45"/>
 </a>
 </g>
 </g>
 <!-- Node116 -->
 <g id="Node000116" class="node">
 <title>Node116</title>
-<g id="a_Node000116"><a xlink:href="class_nuki_1_1_nuki_ble.html#af47efb4e020a327687327ad82963b347" target="_top" xlink:title="Sends an updated authorization entry to the lock via BLE.">
-<polygon fill="white" stroke="#666666" points="379.25,-300.88 214,-300.88 214,-270.38 379.25,-270.38 379.25,-300.88"/>
-<text text-anchor="start" x="222" y="-287.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateAuthorization</text>
-<text text-anchor="middle" x="296.62" y="-276.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entry</text>
+<g id="a_Node000116"><a xlink:href="class_nuki_1_1_nuki_ble.html#a451a1cdad186be0bce54af974fa84949" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="360.88,-338.25 232.38,-338.25 232.38,-319 360.88,-319 360.88,-338.25"/>
+<text text-anchor="middle" x="296.62" y="-324.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::setUltraPin</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node116 -->
-<g id="edge96_Node000003_Node000116" class="edge">
+<g id="edge95_Node000003_Node000116" class="edge">
 <title>Node3&#45;&gt;Node116</title>
-<g id="a_edge96_Node000003_Node000116"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M489.5,-1061.4C489.75,-949.21 485.36,-426.08 383.75,-309.62 380.99,-306.47 377.86,-303.71 374.46,-301.3"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="486,-1061.21 489.46,-1071.23 493,-1061.24 486,-1061.21"/>
+<g id="a_edge95_Node000003_Node000116"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M489.48,-1061.27C489.54,-951.72 484.23,-453.7 383.75,-346.62 377.58,-340.05 369.68,-335.55 361.18,-332.52"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="485.98,-1061.13 489.45,-1071.14 492.98,-1061.15 485.98,-1061.13"/>
 </a>
 </g>
 </g>
 <!-- Node117 -->
 <g id="Node000117" class="node">
 <title>Node117</title>
-<g id="a_Node000117"><a xlink:href="class_nuki_1_1_nuki_ble.html#a88806a3ebd8617a5a56222464984504c" target="_top" xlink:title="Gives a stored fingerprint another name.">
-<polygon fill="white" stroke="#666666" points="374,-251.88 219.25,-251.88 219.25,-221.38 374,-221.38 374,-251.88"/>
-<text text-anchor="start" x="227.25" y="-238.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateFingerprint</text>
-<text text-anchor="middle" x="296.62" y="-227.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entry</text>
+<g id="a_Node000117"><a xlink:href="class_nuki_1_1_nuki_ble.html#af47efb4e020a327687327ad82963b347" target="_top" xlink:title="Sends an updated authorization entry to the lock via BLE.">
+<polygon fill="white" stroke="#666666" points="379.25,-300.88 214,-300.88 214,-270.38 379.25,-270.38 379.25,-300.88"/>
+<text text-anchor="start" x="222" y="-287.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateAuthorization</text>
+<text text-anchor="middle" x="296.62" y="-276.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entry</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node117 -->
-<g id="edge97_Node000003_Node000117" class="edge">
+<g id="edge96_Node000003_Node000117" class="edge">
 <title>Node3&#45;&gt;Node117</title>
-<g id="a_edge97_Node000003_Node000117"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M489.67,-1061.21C490.84,-944.59 490.74,-386.57 383.75,-261.62 380.61,-257.96 376.97,-254.81 372.99,-252.12"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="486.17,-1061.13 489.55,-1071.17 493.17,-1061.21 486.17,-1061.13"/>
+<g id="a_edge96_Node000003_Node000117"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M489.5,-1061.4C489.75,-949.21 485.36,-426.08 383.75,-309.62 380.99,-306.47 377.86,-303.71 374.46,-301.3"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="486,-1061.21 489.46,-1071.23 493,-1061.24 486,-1061.21"/>
 </a>
 </g>
 </g>
 <!-- Node118 -->
 <g id="Node000118" class="node">
 <title>Node118</title>
-<g id="a_Node000118"><a xlink:href="class_nuki_1_1_nuki_ble.html#a0f1be2034e079e676a7771dfb775df81" target="_top" xlink:title="Send an updated keypad entry to the lock via BLE.">
-<polygon fill="white" stroke="#666666" points="367.25,-202.88 226,-202.88 226,-172.38 367.25,-172.38 367.25,-202.88"/>
-<text text-anchor="start" x="234" y="-189.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateKeypad</text>
-<text text-anchor="middle" x="296.62" y="-178.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entry</text>
+<g id="a_Node000118"><a xlink:href="class_nuki_1_1_nuki_ble.html#a88806a3ebd8617a5a56222464984504c" target="_top" xlink:title="Gives a stored fingerprint another name.">
+<polygon fill="white" stroke="#666666" points="374,-251.88 219.25,-251.88 219.25,-221.38 374,-221.38 374,-251.88"/>
+<text text-anchor="start" x="227.25" y="-238.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateFingerprint</text>
+<text text-anchor="middle" x="296.62" y="-227.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entry</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node118 -->
-<g id="edge98_Node000003_Node000118" class="edge">
+<g id="edge97_Node000003_Node000118" class="edge">
 <title>Node3&#45;&gt;Node118</title>
-<g id="a_edge98_Node000003_Node000118"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.18,-1061.38C480.89,-934.44 440.68,-279.59 383.75,-212.62 379.21,-207.29 373.61,-203.05 367.45,-199.7"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="484.67,-1061.24 488.73,-1071.03 491.66,-1060.85 484.67,-1061.24"/>
+<g id="a_edge97_Node000003_Node000118"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M489.67,-1061.21C490.84,-944.59 490.74,-386.57 383.75,-261.62 380.61,-257.96 376.97,-254.81 372.99,-252.12"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="486.17,-1061.13 489.55,-1071.17 493.17,-1061.21 486.17,-1061.13"/>
 </a>
 </g>
 </g>
 <!-- Node119 -->
 <g id="Node000119" class="node">
 <title>Node119</title>
-<g id="a_Node000119"><a xlink:href="class_nuki_1_1_nuki_ble.html#aac2e6b5ca939d23e8f590519b78df9f1" target="_top" xlink:title="Sends the time to be set to the lock via BLE.">
-<polygon fill="white" stroke="#666666" points="362,-154.25 231.25,-154.25 231.25,-135 362,-135 362,-154.25"/>
-<text text-anchor="middle" x="296.62" y="-140.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateTime</text>
+<g id="a_Node000119"><a xlink:href="class_nuki_1_1_nuki_ble.html#a0f1be2034e079e676a7771dfb775df81" target="_top" xlink:title="Send an updated keypad entry to the lock via BLE.">
+<polygon fill="white" stroke="#666666" points="367.25,-202.88 226,-202.88 226,-172.38 367.25,-172.38 367.25,-202.88"/>
+<text text-anchor="start" x="234" y="-189.38" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateKeypad</text>
+<text text-anchor="middle" x="296.62" y="-178.12" font-family="Helvetica,sans-Serif" font-size="10.00">Entry</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node119 -->
-<g id="edge99_Node000003_Node000119" class="edge">
+<g id="edge98_Node000003_Node000119" class="edge">
 <title>Node3&#45;&gt;Node119</title>
-<g id="a_edge99_Node000003_Node000119"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.39,-1061.36C482.13,-930.04 446.09,-232.72 383.75,-163.62 377.9,-157.14 370.39,-152.61 362.24,-149.47"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="484.88,-1061.22 488.85,-1071.04 491.87,-1060.89 484.88,-1061.22"/>
+<g id="a_edge98_Node000003_Node000119"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.18,-1061.38C480.89,-934.44 440.68,-279.59 383.75,-212.62 379.21,-207.29 373.61,-203.05 367.45,-199.7"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="484.67,-1061.24 488.73,-1071.03 491.66,-1060.85 484.67,-1061.24"/>
 </a>
 </g>
 </g>
 <!-- Node120 -->
 <g id="Node000120" class="node">
 <title>Node120</title>
-<g id="a_Node000120"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a8d1a06e5fa6f5fb06923c74fb8c6f6d7" target="_top" xlink:title="Sends an updated time(d) control entry via BLE to the lock. (see addTimeControlEntry()).">
-<polygon fill="white" stroke="#666666" points="358.62,-116.88 234.62,-116.88 234.62,-86.38 358.62,-86.38 358.62,-116.88"/>
-<text text-anchor="start" x="242.62" y="-103.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
-<text text-anchor="middle" x="296.62" y="-92.12" font-family="Helvetica,sans-Serif" font-size="10.00">::updateTimeControlEntry</text>
+<g id="a_Node000120"><a xlink:href="class_nuki_1_1_nuki_ble.html#aac2e6b5ca939d23e8f590519b78df9f1" target="_top" xlink:title="Sends the time to be set to the lock via BLE.">
+<polygon fill="white" stroke="#666666" points="362,-154.25 231.25,-154.25 231.25,-135 362,-135 362,-154.25"/>
+<text text-anchor="middle" x="296.62" y="-140.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::updateTime</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node120 -->
-<g id="edge100_Node000003_Node000120" class="edge">
+<g id="edge99_Node000003_Node000120" class="edge">
 <title>Node3&#45;&gt;Node120</title>
-<g id="a_edge100_Node000003_Node000120"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.44,-1061.38C482.35,-927.11 446.61,-199.58 383.75,-125.62 377.22,-117.94 368.45,-112.61 359,-108.93"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="484.94,-1061.43 488.88,-1071.26 491.93,-1061.11 484.94,-1061.43"/>
+<g id="a_edge99_Node000003_Node000120"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.39,-1061.36C482.13,-930.04 446.09,-232.72 383.75,-163.62 377.9,-157.14 370.39,-152.61 362.24,-149.47"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="484.88,-1061.22 488.85,-1071.04 491.87,-1060.89 484.88,-1061.22"/>
 </a>
 </g>
 </g>
 <!-- Node121 -->
 <g id="Node000121" class="node">
 <title>Node121</title>
-<g id="a_Node000121"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#ad896a195b57a3961a10497c432bc55ed" target="_top" xlink:title="Sends an updated time(d) control entry via BLE to the opener. (see addTimeControlEntry()).">
-<polygon fill="white" stroke="#666666" points="358.62,-67.88 234.62,-67.88 234.62,-37.38 358.62,-37.38 358.62,-67.88"/>
-<text text-anchor="start" x="242.62" y="-54.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
-<text text-anchor="middle" x="296.62" y="-43.12" font-family="Helvetica,sans-Serif" font-size="10.00">::updateTimeControlEntry</text>
+<g id="a_Node000121"><a xlink:href="class_nuki_lock_1_1_nuki_lock.html#a8d1a06e5fa6f5fb06923c74fb8c6f6d7" target="_top" xlink:title="Sends an updated time(d) control entry via BLE to the lock. (see addTimeControlEntry()).">
+<polygon fill="white" stroke="#666666" points="358.62,-116.88 234.62,-116.88 234.62,-86.38 358.62,-86.38 358.62,-116.88"/>
+<text text-anchor="start" x="242.62" y="-103.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiLock::NukiLock</text>
+<text text-anchor="middle" x="296.62" y="-92.12" font-family="Helvetica,sans-Serif" font-size="10.00">::updateTimeControlEntry</text>
 </a>
 </g>
 </g>
 <!-- Node3&#45;&gt;Node121 -->
-<g id="edge101_Node000003_Node000121" class="edge">
+<g id="edge100_Node000003_Node000121" class="edge">
 <title>Node3&#45;&gt;Node121</title>
-<g id="a_edge101_Node000003_Node000121"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M488.54,-1061.19C482.95,-922.54 449.24,-155.93 383.75,-77.62 377.26,-69.86 368.51,-64.43 359.07,-60.64"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="485.04,-1061.23 488.93,-1071.09 492.03,-1060.96 485.04,-1061.23"/>
+<g id="a_edge100_Node000003_Node000121"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.44,-1061.38C482.35,-927.11 446.61,-199.58 383.75,-125.62 377.22,-117.94 368.45,-112.61 359,-108.93"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="484.94,-1061.43 488.88,-1071.26 491.93,-1061.11 484.94,-1061.43"/>
 </a>
 </g>
 </g>
 <!-- Node122 -->
 <g id="Node000122" class="node">
 <title>Node122</title>
-<g id="a_Node000122"><a xlink:href="class_nuki_1_1_nuki_ble.html#a2c962e2c69d9063972790109704dd233" target="_top" xlink:title="Send the verify pincode command via BLE to the lock. This command uses the earlier by saveSecurityPin...">
+<g id="a_Node000122"><a xlink:href="class_nuki_opener_1_1_nuki_opener.html#ad896a195b57a3961a10497c432bc55ed" target="_top" xlink:title="Sends an updated time(d) control entry via BLE to the opener. (see addTimeControlEntry()).">
+<polygon fill="white" stroke="#666666" points="358.62,-67.88 234.62,-67.88 234.62,-37.38 358.62,-37.38 358.62,-67.88"/>
+<text text-anchor="start" x="242.62" y="-54.38" font-family="Helvetica,sans-Serif" font-size="10.00">NukiOpener::NukiOpener</text>
+<text text-anchor="middle" x="296.62" y="-43.12" font-family="Helvetica,sans-Serif" font-size="10.00">::updateTimeControlEntry</text>
+</a>
+</g>
+</g>
+<!-- Node3&#45;&gt;Node122 -->
+<g id="edge101_Node000003_Node000122" class="edge">
+<title>Node3&#45;&gt;Node122</title>
+<g id="a_edge101_Node000003_Node000122"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M488.54,-1061.19C482.95,-922.54 449.24,-155.93 383.75,-77.62 377.26,-69.86 368.51,-64.43 359.07,-60.64"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="485.04,-1061.23 488.93,-1071.09 492.03,-1060.96 485.04,-1061.23"/>
+</a>
+</g>
+</g>
+<!-- Node123 -->
+<g id="Node000123" class="node">
+<title>Node123</title>
+<g id="a_Node000123"><a xlink:href="class_nuki_1_1_nuki_ble.html#a2c962e2c69d9063972790109704dd233" target="_top" xlink:title="Send the verify pincode command via BLE to the lock. This command uses the earlier by saveSecurityPin...">
 <polygon fill="white" stroke="#666666" points="372.88,-19.25 220.38,-19.25 220.38,0 372.88,0 372.88,-19.25"/>
 <text text-anchor="middle" x="296.62" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">Nuki::NukiBle::verifySecurityPin</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node122 -->
-<g id="edge102_Node000003_Node000122" class="edge">
-<title>Node3&#45;&gt;Node122</title>
-<g id="a_edge102_Node000003_Node000122"><a xlink:title=" ">
+<!-- Node3&#45;&gt;Node123 -->
+<g id="edge102_Node000003_Node000123" class="edge">
+<title>Node3&#45;&gt;Node123</title>
+<g id="a_edge102_Node000003_Node000123"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M488.72,-1061.42C484.15,-919.33 455.07,-108.84 383.75,-28.62 380.6,-25.08 376.94,-22.11 372.96,-19.64"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="485.22,-1061.33 489.03,-1071.22 492.21,-1061.11 485.22,-1061.33"/>
 </a>

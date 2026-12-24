@@ -1,0 +1,5 @@
+<map id="Nuki::NukiBle::requestDailyStatistics" name="Nuki::NukiBle::requestDailyStatistics">
+<area shape="rect" id="Node000001" title="Sends a request for daily statistics to the lock via BLE." alt="" coords="207,5,384,46"/>
+<area shape="rect" id="Node000002" href="$class_nuki_lock_1_1_nuki_lock.html#ab52fec3b904be93ff2960ca4a0c8d367" title="Asks the lock for its daily statistics and collects the records for getDailyStatistics()." alt="" coords="5,5,159,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,28,159,28,159,23,191,23"/>
+</map>

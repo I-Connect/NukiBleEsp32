@@ -17,11 +17,12 @@ var searchData=
   ['requestreboot_14',['requestReboot',['../class_nuki_1_1_nuki_ble.html#a80e616a2f3d29be9d96d5233b9fefa1a',1,'Nuki::NukiBle']]],
   ['resethost_15',['resetHost',['../class_nuki_1_1_nuki_ble.html#afaa2410c94c76bb2624b4f4c62740da3',1,'Nuki::NukiBle']]],
   ['retrieveauthorizationentries_16',['retrieveAuthorizationEntries',['../class_nuki_1_1_nuki_ble.html#a0fb824539f7166cc53162e94267f0db0',1,'Nuki::NukiBle']]],
-  ['retrievefingerprintentries_17',['retrieveFingerprintEntries',['../class_nuki_1_1_nuki_ble.html#a09d8e99d5b7844e7d125b05770100eb2',1,'Nuki::NukiBle']]],
-  ['retrieveinternallogentries_18',['retrieveInternalLogEntries',['../class_nuki_lock_1_1_nuki_lock.html#a258002b700deeac812925253cbc578b4',1,'NukiLock::NukiLock']]],
-  ['retrievekeypadentries_19',['retrieveKeypadEntries',['../class_nuki_1_1_nuki_ble.html#a6f669d52198915978c51ee441aec3c6d',1,'Nuki::NukiBle']]],
-  ['retrievekeytunerstate_20',['retrieveKeyTunerState',['../class_nuki_lock_1_1_nuki_lock.html#a3370332602f667df2ee1def8342f79df',1,'NukiLock::NukiLock']]],
-  ['retrievelogentries_21',['retrieveLogEntries',['../class_nuki_lock_1_1_nuki_lock.html#ad0565f3fa1079f9ecfdd195e69c59699',1,'NukiLock::NukiLock::retrieveLogEntries()'],['../class_nuki_opener_1_1_nuki_opener.html#a12ff0e23685b3acb66e6bb0b0a313dda',1,'NukiOpener::NukiOpener::retrieveLogEntries(const uint32_t startIndex, const uint16_t count, const uint8_t sortOrder, const bool totalCount)']]],
-  ['retrieveopenerstate_22',['retrieveOpenerState',['../class_nuki_opener_1_1_nuki_opener.html#a3f4111f3ee83037146d2adf28c29ab8d',1,'NukiOpener::NukiOpener']]],
-  ['retrievetimecontrolentries_23',['retrieveTimeControlEntries',['../class_nuki_lock_1_1_nuki_lock.html#ad0fe612a007b920f8e97888c1a3077da',1,'NukiLock::NukiLock::retrieveTimeControlEntries()'],['../class_nuki_opener_1_1_nuki_opener.html#a298e1bfe615f74c61af6e9c4d540e188',1,'NukiOpener::NukiOpener::retrieveTimeControlEntries()']]]
+  ['retrievedailystatistics_17',['retrieveDailyStatistics',['../class_nuki_lock_1_1_nuki_lock.html#ab52fec3b904be93ff2960ca4a0c8d367',1,'NukiLock::NukiLock']]],
+  ['retrievefingerprintentries_18',['retrieveFingerprintEntries',['../class_nuki_1_1_nuki_ble.html#a09d8e99d5b7844e7d125b05770100eb2',1,'Nuki::NukiBle']]],
+  ['retrieveinternallogentries_19',['retrieveInternalLogEntries',['../class_nuki_lock_1_1_nuki_lock.html#a258002b700deeac812925253cbc578b4',1,'NukiLock::NukiLock']]],
+  ['retrievekeypadentries_20',['retrieveKeypadEntries',['../class_nuki_1_1_nuki_ble.html#a6f669d52198915978c51ee441aec3c6d',1,'Nuki::NukiBle']]],
+  ['retrievekeytunerstate_21',['retrieveKeyTunerState',['../class_nuki_lock_1_1_nuki_lock.html#a3370332602f667df2ee1def8342f79df',1,'NukiLock::NukiLock']]],
+  ['retrievelogentries_22',['retrieveLogEntries',['../class_nuki_lock_1_1_nuki_lock.html#ad0565f3fa1079f9ecfdd195e69c59699',1,'NukiLock::NukiLock::retrieveLogEntries()'],['../class_nuki_opener_1_1_nuki_opener.html#a12ff0e23685b3acb66e6bb0b0a313dda',1,'NukiOpener::NukiOpener::retrieveLogEntries(const uint32_t startIndex, const uint16_t count, const uint8_t sortOrder, const bool totalCount)']]],
+  ['retrieveopenerstate_23',['retrieveOpenerState',['../class_nuki_opener_1_1_nuki_opener.html#a3f4111f3ee83037146d2adf28c29ab8d',1,'NukiOpener::NukiOpener']]],
+  ['retrievetimecontrolentries_24',['retrieveTimeControlEntries',['../class_nuki_lock_1_1_nuki_lock.html#ad0fe612a007b920f8e97888c1a3077da',1,'NukiLock::NukiLock::retrieveTimeControlEntries()'],['../class_nuki_opener_1_1_nuki_opener.html#a298e1bfe615f74c61af6e9c4d540e188',1,'NukiOpener::NukiOpener::retrieveTimeControlEntries()']]]
 ];
