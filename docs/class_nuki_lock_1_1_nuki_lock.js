@@ -2,6 +2,7 @@ var class_nuki_lock_1_1_nuki_lock =
 [
     [ "NukiLock", "class_nuki_lock_1_1_nuki_lock.html#a98d6daa6b2e9adb789bdbfdea5106ff9", null ],
     [ "addTimeControlEntry", "class_nuki_lock_1_1_nuki_lock.html#ae580874f09b745718bb40c263de51c6e", null ],
+    [ "connectWifi", "class_nuki_lock_1_1_nuki_lock.html#a9553ca1de27b690d35bc25684488653c", null ],
     [ "disableAutoUnlock", "class_nuki_lock_1_1_nuki_lock.html#ab7f3198fd83119c4410720add1cb15f4", null ],
     [ "disableNightModeAutoUnlock", "class_nuki_lock_1_1_nuki_lock.html#a757a00aed3f244d2bbf94e5ee43dd37d", null ],
     [ "enableAutoBatteryTypeDetection", "class_nuki_lock_1_1_nuki_lock.html#ac03f0730a8d0fadbbdf4244d8c2e2742", null ],
@@ -42,6 +43,9 @@ var class_nuki_lock_1_1_nuki_lock =
     [ "requestConfig", "class_nuki_lock_1_1_nuki_lock.html#ada503f36c737418195f48743658ed372", null ],
     [ "requestGeneralStatistics", "class_nuki_lock_1_1_nuki_lock.html#ae91c373f6bbb215516f150dcc4adcf28", null ],
     [ "requestKeyTurnerState", "class_nuki_lock_1_1_nuki_lock.html#a28358f24ba27300e6c5098a478e0719e", null ],
+    [ "requestMqttConfig", "class_nuki_lock_1_1_nuki_lock.html#a82099afd9ee4203364cc2706abfab555", null ],
+    [ "requestMqttConfigForMigration", "class_nuki_lock_1_1_nuki_lock.html#a22f2fcb095060ef213e9194ea42442ef", null ],
+    [ "requestWifiConfig", "class_nuki_lock_1_1_nuki_lock.html#aed90d82fa30da9ba2ccb377b425b2e06", null ],
     [ "retrieveDailyStatistics", "class_nuki_lock_1_1_nuki_lock.html#ab52fec3b904be93ff2960ca4a0c8d367", null ],
     [ "retrieveInternalLogEntries", "class_nuki_lock_1_1_nuki_lock.html#a258002b700deeac812925253cbc578b4", null ],
     [ "retrieveKeyTunerState", "class_nuki_lock_1_1_nuki_lock.html#a3370332602f667df2ee1def8342f79df", null ],
@@ -60,6 +64,7 @@ var class_nuki_lock_1_1_nuki_lock =
     [ "setLockNgoTimeout", "class_nuki_lock_1_1_nuki_lock.html#a862978a250acfbc8d814b1ccefc0d0c5", null ],
     [ "setLongitude", "class_nuki_lock_1_1_nuki_lock.html#a13420f720e09979ab066f8257950759d", null ],
     [ "setMotorSpeed", "class_nuki_lock_1_1_nuki_lock.html#a0146d203df1c854d97fb63a22c364507", null ],
+    [ "setMqttConfig", "class_nuki_lock_1_1_nuki_lock.html#a9d2209cdf1199908b041107852b281f6", null ],
     [ "setName", "class_nuki_lock_1_1_nuki_lock.html#a200d970dd36406e1877937ae485730ac", null ],
     [ "setNightModeEndTime", "class_nuki_lock_1_1_nuki_lock.html#aa996984ac02247cb9c603973e654f00d", null ],
     [ "setNightModeStartTime", "class_nuki_lock_1_1_nuki_lock.html#a305eb92359b91b38bf977d150d7e74af", null ],
@@ -70,5 +75,6 @@ var class_nuki_lock_1_1_nuki_lock =
     [ "setUnlatchDuration", "class_nuki_lock_1_1_nuki_lock.html#a3b61331bfe8f2b7432f403de7347cd16", null ],
     [ "setUnlockedPositionOffsetDegrees", "class_nuki_lock_1_1_nuki_lock.html#a8c31082ff2e2f502c03f9ec54ff24ecc", null ],
     [ "setUnlockedToLockedTransitionOffsetDegrees", "class_nuki_lock_1_1_nuki_lock.html#ad061a65419379fb4542529078dc4da08", null ],
+    [ "setWifiConfig", "class_nuki_lock_1_1_nuki_lock.html#a0c4f692b97144b0f5a310cc9568621a3", null ],
     [ "updateTimeControlEntry", "class_nuki_lock_1_1_nuki_lock.html#a8d1a06e5fa6f5fb06923c74fb8c6f6d7", null ]
 ];

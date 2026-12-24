@@ -9,6 +9,7 @@ var searchData=
   ['comparechararray_6',['compareCharArray',['../namespace_nuki.html#af082938ae230246f2df656549bc23761',1,'Nuki']]],
   ['completionstatustostring_7',['completionStatusToString',['../namespace_nuki_lock.html#a5a08c6af3090841e419f5ffeec0db34b',1,'NukiLock::completionStatusToString()'],['../namespace_nuki_opener.html#a0a2d135ae3ef54e3226280e1efa73c2a',1,'NukiOpener::completionStatusToString()']]],
   ['connectble_8',['connectBle',['../class_nuki_1_1_nuki_ble.html#a0924aa3772a05cbb3bff3cb44cb20de7',1,'Nuki::NukiBle']]],
-  ['copypayload_9',['copyPayload',['../class_nuki_1_1_nuki_ble.html#a13736c402acc276535ad00ac78b48f6e',1,'Nuki::NukiBle']]],
-  ['crcvalid_10',['crcValid',['../namespace_nuki.html#a57eb68caa0d15ba3a57abfb79e377816',1,'Nuki']]]
+  ['connectwifi_9',['connectWifi',['../class_nuki_lock_1_1_nuki_lock.html#a9553ca1de27b690d35bc25684488653c',1,'NukiLock::NukiLock']]],
+  ['copypayload_10',['copyPayload',['../class_nuki_1_1_nuki_ble.html#a13736c402acc276535ad00ac78b48f6e',1,'Nuki::NukiBle']]],
+  ['crcvalid_11',['crcValid',['../namespace_nuki.html#a57eb68caa0d15ba3a57abfb79e377816',1,'Nuki']]]
 ];
