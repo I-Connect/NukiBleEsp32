@@ -38,7 +38,7 @@ var searchData=
   ['setgeneraltimeout_35',['setGeneralTimeout',['../class_nuki_1_1_nuki_ble.html#a695d57f7315d6aeca701f18171723dd7',1,'Nuki::NukiBle']]],
   ['setintercomid_36',['setIntercomID',['../class_nuki_opener_1_1_nuki_opener.html#adcae42098c358cbda1e926c1cd463b3e',1,'NukiOpener::NukiOpener']]],
   ['setkeypad2config_37',['SetKeypad2Config',['../namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a7b69198ffd2cfbc1873250f52700f3cc',1,'Nuki']]],
-  ['setkeypad2config_38',['setKeypad2Config',['../class_nuki_1_1_nuki_ble.html#aac1b291941c6517f2e8bda01db1b2e20',1,'Nuki::NukiBle']]],
+  ['setkeypad2config_38',['setKeypad2Config',['../class_nuki_1_1_nuki_ble.html#aac1b291941c6517f2e8bda01db1b2e20',1,'Nuki::NukiBle::setKeypad2Config(NewKeypad2Config newKeypad2Config)'],['../class_nuki_1_1_nuki_ble.html#a7eb30a1d655dc577e075dd3a448110f2',1,'Nuki::NukiBle::setKeypad2Config(NewKeypad2Config newKeypad2Config, uint8_t nfcMode, uint8_t nfcPollingInterval, uint8_t theftDetection)']]],
   ['setlatitude_39',['setLatitude',['../class_nuki_lock_1_1_nuki_lock.html#a74af452143f4b51466421f3daf6b05dd',1,'NukiLock::NukiLock::setLatitude()'],['../class_nuki_opener_1_1_nuki_opener.html#a0bdd923d50e748afe15244920193c4cd',1,'NukiOpener::NukiOpener::setLatitude()']]],
   ['setledbrightness_40',['setLedBrightness',['../class_nuki_lock_1_1_nuki_lock.html#a256465793a3f5d36dc1824b76fe6645b',1,'NukiLock::NukiLock']]],
   ['setlockedpositionoffsetdegrees_41',['setLockedPositionOffsetDegrees',['../class_nuki_lock_1_1_nuki_lock.html#a1725408f522d05b40cae03c8d4d72d4d',1,'NukiLock::NukiLock']]],

@@ -68,10 +68,10 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "_nuki_ble_8cpp.html",
-"class_nuki_1_1_nuki_ble.html#af5c530a86b19d15b54d57417e8082ee3",
-"class_nuki_opener_1_1_nuki_opener.html#ae70a6f5395cabdfd04af7685caac09b3",
-"namespace_nuki.html#aa55754f0a4a54a7a7334bc38a1d82632",
-"namespace_nuki_opener.html#a34441b9bfeae74b37f336fd49594c92aa9a186789c704a614d2f5b01d13d5b0ba"
+"class_nuki_1_1_nuki_ble.html#af47efb4e020a327687327ad82963b347",
+"class_nuki_opener_1_1_nuki_opener.html#ae43af00023df78b352c61c98730c1aa9",
+"namespace_nuki.html#a9b44f3ddcf321dc493ba92492fea1b5d",
+"namespace_nuki_opener.html#a34441b9bfeae74b37f336fd49594c92a"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

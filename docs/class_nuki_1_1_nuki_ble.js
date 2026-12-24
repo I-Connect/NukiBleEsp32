@@ -82,6 +82,7 @@ var class_nuki_1_1_nuki_ble =
     [ "setEventHandler", "class_nuki_1_1_nuki_ble.html#a99b0da8b11159f56ca3ab029b90610ae", null ],
     [ "setGeneralTimeout", "class_nuki_1_1_nuki_ble.html#a695d57f7315d6aeca701f18171723dd7", null ],
     [ "setKeypad2Config", "class_nuki_1_1_nuki_ble.html#aac1b291941c6517f2e8bda01db1b2e20", null ],
+    [ "setKeypad2Config", "class_nuki_1_1_nuki_ble.html#a7eb30a1d655dc577e075dd3a448110f2", null ],
     [ "setPower", "class_nuki_1_1_nuki_ble.html#a3b81c76b2910c6a0f3016de10d82ca98", null ],
     [ "setSecurityPin", "class_nuki_1_1_nuki_ble.html#a6603fe4282fcab83f3038400e2c70207", null ],
     [ "setUltraPin", "class_nuki_1_1_nuki_ble.html#a451a1cdad186be0bce54af974fa84949", null ],
