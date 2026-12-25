@@ -347,6 +347,18 @@ class NukiBle : public BLEClientCallbacks, public BleScanner::Subscriber {
     Nuki::CmdResult requestAccessoryInfo(const uint8_t accessoryType, AccessoryInfo* retrievedAccessoryInfo);
 
     /**
+     * @brief Switches the device's activity log on or off.
+     */
+    Nuki::CmdResult enableLogging(bool enable);
+
+    /**
+     * @brief Asks the device whether its activity log is on (the count request also carries that).
+     *
+     * @param enabled filled when the result is Success
+     */
+    Nuki::CmdResult requestLoggingEnabled(bool* enabled);
+
+    /**
      * @brief Reads the settings of the Keypad 2 paired to the lock or opener (LED brightness,
      * battery type, button mode, the action of its back key).
      *
