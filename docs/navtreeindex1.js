@@ -1,16 +1,12 @@
 var NAVTREEINDEX1 =
 {
-"class_nuki_1_1_nuki_ble.html#af1f1e299e8d97e053bba80e92ba285d6":[2,0,0,0,16],
-"class_nuki_1_1_nuki_ble.html#af3650133f46aeca48a5f01b95d23ab71":[1,0,0,0,48],
-"class_nuki_1_1_nuki_ble.html#af3650133f46aeca48a5f01b95d23ab71":[2,0,0,0,48],
-"class_nuki_1_1_nuki_ble.html#af47efb4e020a327687327ad82963b347":[1,0,0,0,86],
-"class_nuki_1_1_nuki_ble.html#af47efb4e020a327687327ad82963b347":[2,0,0,0,86],
-"class_nuki_1_1_nuki_ble.html#af5c530a86b19d15b54d57417e8082ee3":[1,0,0,0,22],
-"class_nuki_1_1_nuki_ble.html#af5c530a86b19d15b54d57417e8082ee3":[2,0,0,0,22],
-"class_nuki_1_1_nuki_ble.html#afaa2410c94c76bb2624b4f4c62740da3":[1,0,0,0,61],
-"class_nuki_1_1_nuki_ble.html#afaa2410c94c76bb2624b4f4c62740da3":[2,0,0,0,61],
-"class_nuki_1_1_nuki_ble.html#afd7900728075918c1b3175e1af45af2c":[1,0,0,0,105],
-"class_nuki_1_1_nuki_ble.html#afd7900728075918c1b3175e1af45af2c":[2,0,0,0,105],
+"class_nuki_1_1_nuki_ble.html#af47efb4e020a327687327ad82963b347":[2,0,0,0,84],
+"class_nuki_1_1_nuki_ble.html#af5c530a86b19d15b54d57417e8082ee3":[1,0,0,0,21],
+"class_nuki_1_1_nuki_ble.html#af5c530a86b19d15b54d57417e8082ee3":[2,0,0,0,21],
+"class_nuki_1_1_nuki_ble.html#afaa2410c94c76bb2624b4f4c62740da3":[1,0,0,0,59],
+"class_nuki_1_1_nuki_ble.html#afaa2410c94c76bb2624b4f4c62740da3":[2,0,0,0,59],
+"class_nuki_1_1_nuki_ble.html#afd7900728075918c1b3175e1af45af2c":[1,0,0,0,103],
+"class_nuki_1_1_nuki_ble.html#afd7900728075918c1b3175e1af45af2c":[2,0,0,0,103],
 "class_nuki_1_1_nuki_ble.html#afe0f8813341d3666aae927febd4ed866":[1,0,0,0,12],
 "class_nuki_1_1_nuki_ble.html#afe0f8813341d3666aae927febd4ed866":[2,0,0,0,12],
 "class_nuki_1_1_smartlock_event_handler.html":[1,0,0,1],
@@ -249,5 +245,9 @@ var NAVTREEINDEX1 =
 "class_nuki_opener_1_1_nuki_opener.html#ac4f34c593d6f10ac2c20b916fb95189a":[2,0,2,1,7],
 "class_nuki_opener_1_1_nuki_opener.html#acbe5597eb82f0d9127af22dee5967f50":[1,0,2,1,8],
 "class_nuki_opener_1_1_nuki_opener.html#acbe5597eb82f0d9127af22dee5967f50":[2,0,2,1,8],
-"class_nuki_opener_1_1_nuki_opener.html#ad6de014d1210f9e0d6d0322bac55450d":[1,0,2,1,46]
+"class_nuki_opener_1_1_nuki_opener.html#ad6de014d1210f9e0d6d0322bac55450d":[1,0,2,1,46],
+"class_nuki_opener_1_1_nuki_opener.html#ad6de014d1210f9e0d6d0322bac55450d":[2,0,2,1,46],
+"class_nuki_opener_1_1_nuki_opener.html#ad77022352f265372617097e22954a21a":[1,0,2,1,34],
+"class_nuki_opener_1_1_nuki_opener.html#ad77022352f265372617097e22954a21a":[2,0,2,1,34],
+"class_nuki_opener_1_1_nuki_opener.html#ad896a195b57a3961a10497c432bc55ed":[1,0,2,1,50]
 };

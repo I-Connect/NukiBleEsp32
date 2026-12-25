@@ -1,9 +1,5 @@
 var NAVTREEINDEX4 =
 {
-"namespace_nuki_lock.html#aff57e9657e2803dfe3cd3f02fa9710a3a5337798a2b8d599f0064c8df24f49166":[1,0,1,13,4],
-"namespace_nuki_lock.html#aff57e9657e2803dfe3cd3f02fa9710a3a87b7760f14fbff78d8819291f36ab9a0":[1,0,1,13,2],
-"namespace_nuki_lock.html#aff57e9657e2803dfe3cd3f02fa9710a3aa45da96d0bf6575970f2d27af22be28a":[1,0,1,13,0],
-"namespace_nuki_lock.html#aff57e9657e2803dfe3cd3f02fa9710a3aab0a7cf5deeda86b66467df64c3b6122":[1,0,1,13,6],
 "namespace_nuki_lock.html#aff57e9657e2803dfe3cd3f02fa9710a3ad98b75258e3580d3f48a9c385502ded0":[1,0,1,13,5],
 "namespace_nuki_lock.html#aff57e9657e2803dfe3cd3f02fa9710a3ae1ba155a9f2e8c3be94020eef32a0301":[1,0,1,13,1],
 "namespace_nuki_lock.html#aff57e9657e2803dfe3cd3f02fa9710a3aec0fc0100c4fc1ce4eea230c3dc10360":[1,0,1,13,7],
