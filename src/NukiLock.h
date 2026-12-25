@@ -482,6 +482,19 @@ class NukiLock : public Nuki::NukiBle {
     Nuki::CmdResult requestGeneralStatistics(GeneralStatistics* retrievedGeneralStatistics);
 
     /**
+     * @brief Reads the settings of the door sensor paired to the lock.
+     *
+     * @param retrievedDoorSensorConfig filled when the result is Success
+     */
+    Nuki::CmdResult requestDoorSensorConfig(DoorSensorConfig* retrievedDoorSensorConfig);
+
+    /**
+     * @brief Writes the settings of the door sensor paired to the lock. The two logging switches
+     * are only sent to a lock that reported them in requestDoorSensorConfig().
+     */
+    Nuki::CmdResult setDoorSensorConfig(DoorSensorConfig newDoorSensorConfig);
+
+    /**
      * @brief Get the daily statistics received after requestDailyStatistics(): one record per
      * day, at most the five the request asks for.
      *
@@ -624,6 +637,7 @@ class NukiLock : public Nuki::NukiBle {
     DailyStatistics dailyStatistics;
     std::list<DailyStatistics> listOfDailyStatistics;
     DoorSensorConfig doorSensorConfig;
+    uint16_t doorSensorConfigLen = 0;
 };
 
 }

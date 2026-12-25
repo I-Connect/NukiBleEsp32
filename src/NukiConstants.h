@@ -122,6 +122,7 @@ enum class Command : uint16_t {
   RestoreConfig                 = 0x004B,
   AuthorizationInfo             = 0x004C,
   ContinuousModeAction          = 0x0057, // Opener only
+  SetDoorSensorConfig           = 0x0057, // Smart Lock only (same number, other device)
   RequestDoorSensorConfig       = 0x0058,
   DoorSensorConfig              = 0x0059,
   RequestDailyStatistics        = 0x0060,
