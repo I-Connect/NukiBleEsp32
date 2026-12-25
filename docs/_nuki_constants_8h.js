@@ -80,6 +80,7 @@ var _nuki_constants_8h =
       [ "Nuki::Command::RestoreConfig", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ad9b3af6038126acc8de62f4630be06dc", null ],
       [ "Nuki::Command::AuthorizationInfo", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a3522e2e2cc2866df2b78700d2d12212a", null ],
       [ "Nuki::Command::ContinuousModeAction", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3ad268b1df866143853a1ebc51e253e5bf", null ],
+      [ "Nuki::Command::SetDoorSensorConfig", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a251e5704c745c5a877685fb32293336e", null ],
       [ "Nuki::Command::RequestDoorSensorConfig", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3aeb853dcef930e93137f679b18fd3c04f", null ],
       [ "Nuki::Command::DoorSensorConfig", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a90a3a41dac6ea1e62faf2a7b91afc3a4", null ],
       [ "Nuki::Command::RequestDailyStatistics", "namespace_nuki.html#a0e3bec2ecdc2c4b53aeac3afcf0ef5f3a2a9e206de26861d2c48aff10ef6ef396", null ],
