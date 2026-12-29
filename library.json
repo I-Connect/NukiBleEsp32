@@ -29,10 +29,6 @@
       "version": "h2zero/NimBLE-Arduino @ ^1.4.0"
     },
     {
-      "name": "CRC16",
-      "version": "https://github.com/vinmenn/Crc16"
-    },
-    {
       "name": "BleScanner",
       "version": "https://github.com/I-Connect/BleScanner"
     }
